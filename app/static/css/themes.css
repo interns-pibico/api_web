@@ -1,0 +1,233 @@
+/* ========================================
+   THEMES CSS - pibiCo
+   Dark & Light Mode
+   ======================================== */
+
+/* Light Theme (Default) */
+[data-theme="light"] {
+    /* Colors */
+    --color-primary: #4682b4;
+    --color-primary-dark: #3a6d96;
+    --color-primary-light: #6ba3d4;
+    --color-accent: #8f1402;
+    --color-accent-dark: #6b0f01;
+    --color-accent-light: #b81b07;
+    
+    --color-text: #06090e;
+    --color-text-light: #4a5568;
+    --color-background: #eff4f9;
+    --color-surface: #ffffff;
+    --color-border: #d1d1d1;
+    --color-neutral: #768089;
+
+                                            
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    /* Colors */
+    --color-primary: #6ba3d4;
+    --color-primary-dark: #4682b4;
+    --color-primary-light: #8ec5e8;
+    --color-accent: #d41f0b;
+    --color-accent-dark: #8f1402;
+    --color-accent-light: #ff3820;
+    
+    --color-text: #f8fafc;
+    --color-text-light: #cbd5e1;
+    --color-background: #0f172a;
+    --color-surface: #1e293b;
+    --color-border: #334155;
+    --color-neutral: #94a3b8;
+    
+    /* Shadows - Adjusted for dark mode */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6), 0 10px 10px -5px rgba(0, 0, 0, 0.5);
+}
+
+/* Theme Transition */
+[data-theme] {
+    transition: background-color var(--transition-base), 
+                color var(--transition-base);
+}
+
+/* Dark Theme Adjustments for Specific Elements */
+
+/* Header in Dark Mode */
+[data-theme="dark"] .header {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* Cards in Dark Mode */
+[data-theme="dark"] .card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+}
+
+/* Inputs in Dark Mode */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+    background-color: var(--color-background);
+    border-color: var(--color-border);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] input:focus,
+[data-theme="dark"] textarea:focus,
+[data-theme="dark"] select:focus {
+    border-color: var(--color-primary);
+}
+
+/* Buttons in Dark Mode */
+[data-theme="dark"] .btn--outline {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+[data-theme="dark"] .btn--outline:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+[data-theme="dark"] .btn--ghost:hover {
+    background-color: var(--color-surface);
+}
+
+/* Navigation in Dark Mode */
+[data-theme="dark"] .nav__menu {
+    background-color: var(--color-surface);
+}
+
+[data-theme="dark"] .nav__language-btn,
+[data-theme="dark"] .nav__theme-toggle {
+    border-color: var(--color-border);
+}
+
+[data-theme="dark"] .nav__language-btn:hover,
+[data-theme="dark"] .nav__theme-toggle:hover {
+    background-color: var(--color-background);
+}
+
+[data-theme="dark"] .nav__language-dropdown {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+[data-theme="dark"] .nav__language-option:hover {
+    background-color: var(--color-background);
+}
+
+/* Footer in Dark Mode */
+[data-theme="dark"] .footer {
+    background-color: #020617;
+    border-top: 1px solid var(--color-border);
+}
+
+/* Images and SVG Filters in Dark Mode */
+[data-theme="dark"] img:not([src*=".svg"]) {
+    opacity: 0.9;
+}
+
+/* Logo Filter in Dark Mode */
+[data-theme="dark"] .nav__logo-img {
+    filter: brightness(0) invert(1);
+}
+
+/* Smooth transitions for theme changes */
+* {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-duration: 0s;
+    transition-timing-function: ease-in-out;
+}
+
+[data-theme] * {
+    transition-duration: var(--transition-base);
+}
+
+/* Prevent transition on first load */
+.no-transitions * {
+    transition: none !important;
+}
+
+/* ========================================
+   THEME TOGGLE ANIMATION
+   ======================================== */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.nav__theme-toggle:active .theme-icon {
+    animation: rotate 0.5s ease-in-out;
+}
+
+/* ========================================
+   PREFERS COLOR SCHEME
+   ======================================== */
+
+/* Respect system preferences if no theme is set */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+        --color-primary: #6ba3d4;
+        --color-primary-dark: #4682b4;
+        --color-primary-light: #8ec5e8;
+        --color-accent: #d41f0b;
+        --color-accent-dark: #8f1402;
+        --color-accent-light: #ff3820;
+        
+        --color-text: #f8fafc;
+        --color-text-light: #cbd5e1;
+        --color-background: #0f172a;
+        --color-surface: #1e293b;
+        --color-border: #334155;
+        --color-neutral: #94a3b8;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --color-border: #000000;
+    }
+    
+    [data-theme="dark"] {
+        --color-border: #ffffff;
+    }
+    
+    .btn,
+    .nav__link,
+    .footer__link {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

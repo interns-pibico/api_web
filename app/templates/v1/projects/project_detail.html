@@ -1,0 +1,87 @@
+<!-- Proyecto Modal/Detail Section -->
+<div class="proyecto-modal" id="proyecto-modal">
+    <div class="proyecto-modal__overlay"></div>
+
+    <div class="proyecto-modal__container">
+        <!-- Close Button -->
+        <button class="proyecto-modal__close" aria-label="{{ _('Cerrar') }}">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Header -->
+        <div class="proyecto-modal__header">
+            <!-- Technology Badges Banner -->
+            <div class="proyecto-modal__tech-badges" id="proyecto-modal-tech-badges"></div>
+
+            <h2 class="proyecto-modal__title" id="proyecto-modal-title"></h2>
+
+            <!-- Company + Location -->
+            <p class="proyecto-modal__location" id="proyecto-modal-location"></p>
+
+            <!-- Short Description -->
+            <p class="proyecto-modal__short-desc" id="proyecto-modal-short-desc"></p>
+        </div>
+
+        <!-- Content -->
+        <div class="proyecto-modal__content">
+            <!-- Hero Image -->
+            <div class="proyecto-modal__hero" id="proyecto-modal-hero">
+                <img class="proyecto-modal__hero-img" id="proyecto-modal-img" src="" alt="">
+            </div>
+
+            <!-- Info Bar: Year | Location | Technology -->
+            <div class="proyecto-modal__info-bar" id="proyecto-modal-info-bar">
+                <div class="proyecto-modal__info-item" id="proyecto-modal-info-year">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span id="proyecto-modal-year"></span>
+                </div>
+                <div class="proyecto-modal__info-item" id="proyecto-modal-info-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span id="proyecto-modal-info-loc"></span>
+                </div>
+                <div class="proyecto-modal__info-item" id="proyecto-modal-info-sector">
+                    <i class="fa-solid fa-industry"></i>
+                    <span id="proyecto-modal-sector"></span>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="proyecto-modal__section" id="proyecto-modal-desc-section">
+                <h3 class="proyecto-modal__section-title">{{ _('Descripcion') }}</h3>
+                <p class="proyecto-modal__text" id="proyecto-modal-description"></p>
+            </div>
+
+            <!-- Requirements -->
+            <div class="proyecto-modal__section" id="proyecto-modal-req-section">
+                <h3 class="proyecto-modal__section-title">{{ _('Requisitos') }}</h3>
+                <ul class="proyecto-modal__list" id="proyecto-modal-requirements"></ul>
+            </div>
+
+            <!-- Expected Results -->
+            <div class="proyecto-modal__section" id="proyecto-modal-results-section">
+                <h3 class="proyecto-modal__section-title">{{ _('Resultados esperados') }}</h3>
+                <ul class="proyecto-modal__list" id="proyecto-modal-results"></ul>
+            </div>
+
+            <!-- Technologies -->
+            <div class="proyecto-modal__section" id="proyecto-modal-tech-section">
+                <h3 class="proyecto-modal__section-title">{{ _('Tecnologias') }}</h3>
+                <div class="proyecto-modal__tags" id="proyecto-modal-technologies"></div>
+            </div>
+
+            <!-- Photo Gallery -->
+            <div class="proyecto-modal__section" id="proyecto-modal-gallery-section">
+                <h3 class="proyecto-modal__section-title">{{ _('Galeria') }}</h3>
+                <div class="proyecto-modal__gallery" id="proyecto-modal-gallery"></div>
+            </div>
+
+            <!-- Actions -->
+            <div class="proyecto-modal__actions">
+                <button class="btn btn--outline proyecto-modal__close-trigger">
+                    <i class="fa-solid fa-xmark"></i>
+                    {{ _('Cerrar') }}
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

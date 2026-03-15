@@ -1,0 +1,19 @@
+{% block content %}
+<section class="hero" id="inicio">
+    <!-- Three.js Particle Background -->
+    <div class="hero__particles" id="hero-particles"></div>
+
+    <div class="hero__container">
+        <div class="hero__tagline">
+        <span class="hero__tagline--span1">{{ _('LA EXPERIENCIA PASADA...') }}</span>
+        <span class="hero__tagline--span2">{{ _('EL MOTOR DE NUESTRO FUTURO') }}</span>
+        </div>
+        <h1 class="hero__title">{{ _('Transformando ideas en soluciones') }}</h1>
+        <p class="hero__description">{{ _('Soluciones de gestión empresarial y tecnología digital a medida. Trabajamos con empresas que buscan resultados efectivos, fiables y transparentes') }}</p>
+        <div class="hero__buttons">
+            <a href="#servicios" class="hero__btn hero__btn--primary">{{ _('Explorar Servicios') }}</a>
+            <a href="#contacto" class="hero__btn hero__btn--secondary">{{ _('Hablemos') }}</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

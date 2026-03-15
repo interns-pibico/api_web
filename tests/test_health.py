@@ -1,0 +1,13 @@
+"""Tests for the /health endpoint."""
+
+
+def test_health_returns_200(client):
+    response = client.get("/health")
+    assert response.status_code == 200
+
+
+def test_health_json_structure(client):
+    data = client.get("/health").json()
+    assert data["status"] == "ok"
+    assert "app" in data
+    assert "version" in data

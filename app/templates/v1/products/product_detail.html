@@ -1,0 +1,157 @@
+<!-- PILoT Modal/Detail Section -->
+<div class="producto-modal" id="pilot-modal">
+    <div class="producto-modal__overlay"></div>
+
+    <div class="producto-modal__container">
+        <!-- Close Button -->
+        <button class="producto-modal__close" aria-label="{{ _('Cerrar') }}" onclick="Modal.closeAll();">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Header con fondo azul -->
+        <div class="producto-modal__header">
+            <span class="producto-modal__badge">{{ _('Producto Tecnológico') }}</span>
+            <h2 class="producto-modal__title">PILoT</h2>
+            <p class="producto-modal__tagline">{{ _('Processes with Internet or Localnet of Things') }}</p>
+        </div>
+
+        <!-- Modal Content con fondo claro -->
+        <div class="producto-modal__content">
+            <!-- Hero Image -->
+            <div class="producto-modal__hero">
+                <img src="{{ url_for('static', path='/img/pilot/hero-pilot.png') }}" alt="PILoT - Solución IoT Industrial" class="producto-modal__hero-img">
+            </div>
+            
+            <!-- Description -->
+            <div class="producto-modal__section">
+                <h3 class="producto-modal__section-title">{{ _('Qué es PILoT') }}</h3>
+                <p class="producto-modal__text">
+                    {{ _('PILoT es una solución integral hardware + software diseñada para PYMEs que integra dispositivos IoT industriales.') }} 
+                    <strong>{{ _('Creemos que la tecnología debe adaptarse a tu negocio, no al revés.') }}</strong> 
+                    {{ _('Por eso PILoT se personaliza completamente según tus necesidades y forma de trabajar. No buscamos cambiar tu negocio, sino hacerte más eficiente con herramientas a tu medida.') }}
+                </p>
+            </div>
+            
+            <!-- Características -->
+            <div class="producto-modal__section">
+                <h3 class="producto-modal__section-title">{{ _('Características principales') }}</h3>
+                <ul class="producto-modal__features">
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Multiusuario, multiempresa, multiidioma y multidivisa') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Tecnología open-source (Python, Web)') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Funciona en local sin conexión a Internet') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Integración de sensores IoT industriales') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Gestión documental, RRHH, materiales y equipos') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Portal web, tienda y portal de proveedores integrado') }}
+                    </li>
+                    <li class="producto-modal__feature">
+                        <i class="fa-solid fa-check"></i>
+                        {{ _('Mejora continua con IA explicable') }}
+                    </li>
+                </ul>
+                
+                <div class="producto-modal__image-feature">
+                    <img src="{{ url_for('static', path='/img/pilot/pibiAId.png') }}" alt="pibiAId - IA Explicable" class="producto-modal__feature-img">
+                </div>
+            </div>
+            
+            <!-- Sectores -->
+            <div class="producto-modal__section">
+                <h3 class="producto-modal__section-title">{{ _('Sectores de aplicación') }}</h3>
+                <div class="producto-modal__tags">
+                    <span class="producto-modal__tag">{{ _('Metalmecánico') }}</span>
+                    <span class="producto-modal__tag">{{ _('Construcción') }}</span>
+                    <span class="producto-modal__tag">{{ _('Agroalimentario') }}</span>
+                    <span class="producto-modal__tag">{{ _('Salud') }}</span>
+                    <span class="producto-modal__tag">{{ _('Reciclaje') }}</span>
+                    <span class="producto-modal__tag">{{ _('Marítimo') }}</span>
+                    <span class="producto-modal__tag">{{ _('Medioambiente') }}</span>
+                </div>
+            </div>
+            
+            <!-- Validación -->
+            <div class="producto-modal__section">
+                <h3 class="producto-modal__section-title">{{ _('Validación') }}</h3>
+                <div class="producto-modal__validation">
+                    <div class="validation-item">
+                        <i class="fa-solid fa-mountain-sun validation-item__icon"></i>
+                        <div class="validation-item__content">
+                            <h4 class="validation-item__title">South Summit 2022</h4>
+                            <p class="validation-item__description">{{ _('Presentación del prototipo en Madrid') }}</p>
+                        </div>
+                    </div>
+                    <div class="validation-item">
+                        <i class="fa-solid fa-trophy validation-item__icon"></i>
+                        <div class="validation-item__content">
+                            <h4 class="validation-item__title">AT-Virtual Interreg</h4>
+                            <p class="validation-item__description">{{ _('Ganador de los 3 Retos IoT Internacionales') }}</p>
+                        </div>
+                    </div>
+                    <div class="validation-item">
+                        <i class="fa-solid fa-award validation-item__icon"></i>
+                        <div class="validation-item__content">
+                            <h4 class="validation-item__title">IDEPA - SEKUENS - EBT 2021</h4>
+                            <p class="validation-item__description">{{ _('Subvención Empresa Base Tecnológica') }}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Implantaciones -->
+            <div class="producto-modal__section">
+                <h3 class="producto-modal__section-title">{{ _('Implantaciones') }}</h3>
+                <div class="producto-modal__clients">
+                    <div class="producto-modal__clients-scroll">
+                        <span class="client-name">Munster Technological University</span>
+                        <span class="client-name">ENIDH Lisboa</span>
+                        <span class="client-name">SASEMAR</span>
+                        <span class="client-name">Mecanizados Gijón</span>
+                        <span class="client-name">Leolia</span>
+                        <span class="client-name">KRL</span>
+                        <span class="client-name">Iquord</span>
+                        <span class="client-name">Imasa</span>
+                        <span class="client-name">Garciarama</span>
+                        <!-- Duplicados para efecto scroll infinito -->
+                        <span class="client-name">Munster Technological University</span>
+                        <span class="client-name">ENIDH Lisboa</span>
+                        <span class="client-name">SASEMAR</span>
+                        <span class="client-name">Mecanizados Gijón</span>
+                        <span class="client-name">Leolia</span>
+                        <span class="client-name">KRL</span>
+                        <span class="client-name">Iquord</span>
+                        <span class="client-name">Imasa</span>
+                        <span class="client-name">Garciarama</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTAs -->
+            <div class="producto-modal__actions">
+                <a href="https://demo.pibico.es" target="_blank" class="btn btn--primary">
+                    <i class="fa-solid fa-desktop"></i>
+                    {{ _('Ver Demo') }}
+                </a>
+                <a href="#contacto" class="btn btn--outline producto-modal__close-trigger" onclick="Modal.closeAll();">
+                    <i class="fa-solid fa-envelope"></i>
+                    {{ _('Solicitar información') }}
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

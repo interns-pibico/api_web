@@ -1,0 +1,52 @@
+<!-- Contact / Hablemos Section -->
+<section class="contacto section" id="contacto">
+    <div class="contacto__container container">
+
+        <div class="contacto__header">
+            <h2 class="contacto__title">{{ _('CONTACTO') }}</h2>
+            <p class="contacto__subtitle">{{ _('HABLEMOS') }}</p>
+        </div>
+
+        <div class="contacto__body">
+            <p class="contacto__text">
+                {{ _('Cuéntanos tu proyecto y te ayudamos a hacerlo realidad.') }}
+            </p>
+
+            <button class="contacto__btn" id="contacto-open-btn">
+                {{ _('Contacto') }}
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button class="contacto__location" id="contacto-location-btn" type="button">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Gijón, Asturias — Spain</span>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Map Modal -->
+<div class="mapa-modal" id="mapa-modal">
+    <div class="mapa-modal__overlay"></div>
+    <div class="mapa-modal__container">
+        <button class="mapa-modal__close" aria-label="{{ _('Cerrar') }}">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="mapa-modal__header">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Gijón, Asturias — Spain</span>
+        </div>
+        <div class="mapa-modal__body">
+            <iframe
+                id="mapa-modal-iframe"
+                src=""
+                width="100%" height="100%" frameborder="0"
+                allowfullscreen loading="lazy"
+                title="{{ _('Mapa de ubicación — Gijón, Asturias') }}">
+            </iframe>
+        </div>
+    </div>
+</div>
+
+{% include 'v1/contact/contact_detail.html' %}

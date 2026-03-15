@@ -1,0 +1,85 @@
+<!-- Contact Modal -->
+<div class="contacto-modal" id="contacto-modal">
+    <div class="contacto-modal__overlay"></div>
+
+    <div class="contacto-modal__container">
+        <!-- Close Button -->
+        <button class="contacto-modal__close" aria-label="{{ _('Cerrar') }}">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Header -->
+        <div class="contacto-modal__header">
+            <h2 class="contacto-modal__title">{{ _('Trabajemos juntos') }}</h2>
+            <p class="contacto-modal__desc">
+                {{ _('Cuéntanos sobre tu proyecto o idea y nos pondremos en contacto contigo.') }}
+            </p>
+            <p class="contacto-modal__email-hint">
+                {{ _('O escríbenos directamente a') }}
+                <a href="mailto:proyectos@pibico.es">proyectos@pibico.es</a>
+            </p>
+        </div>
+
+        <!-- Form -->
+        <div class="contacto-modal__content">
+            <form id="contact-form" class="contacto-modal__form" novalidate>
+                <div class="form-group">
+                    <label for="contact-name" class="contacto-modal__label">{{ _('Nombre') }} *</label>
+                    <input type="text" id="contact-name" name="name" class="contacto-modal__input"
+                           placeholder="{{ _('Tu nombre') }}" required minlength="2" maxlength="150">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email" class="contacto-modal__label">{{ _('Email') }} *</label>
+                    <input type="email" id="contact-email" name="email" class="contacto-modal__input"
+                           placeholder="{{ _('Tu email') }}" required>
+                </div>
+
+                <div class="contacto-modal__form-row">
+                    <div class="form-group">
+                        <label for="contact-phone" class="contacto-modal__label">{{ _('Teléfono') }}</label>
+                        <input type="tel" id="contact-phone" name="phone" class="contacto-modal__input"
+                               placeholder="{{ _('Tu teléfono') }}" maxlength="30">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-company" class="contacto-modal__label">{{ _('Empresa') }}</label>
+                        <input type="text" id="contact-company" name="company" class="contacto-modal__input"
+                               placeholder="{{ _('Tu empresa') }}" maxlength="200">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message" class="contacto-modal__label">{{ _('Mensaje') }} *</label>
+                    <textarea id="contact-message" name="message" class="contacto-modal__input contacto-modal__textarea"
+                              placeholder="{{ _('Cuéntanos sobre tu proyecto o idea') }}"
+                              required minlength="10" maxlength="5000" rows="5"></textarea>
+                </div>
+
+                <button type="submit" class="contacto-modal__submit" id="contact-submit">
+                    <span class="contacto-modal__submit-text">{{ _('Enviar Mensaje') }}</span>
+                    <span class="contacto-modal__submit-loading" style="display:none;">
+                        <i class="fa-solid fa-spinner fa-spin"></i> {{ _('Enviando...') }}
+                    </span>
+                </button>
+            </form>
+
+            <!-- Success state -->
+            <div id="contact-success" class="contacto-modal__success" style="display:none;">
+                <div class="contacto-modal__success-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="contacto-modal__success-title">{{ _('¡Gracias por contactarnos!') }}</h3>
+                <p class="contacto-modal__success-text">
+                    {{ _('Tu mensaje ha sido recibido. Nos pondremos en contacto contigo lo antes posible.') }}
+                </p>
+                <button class="contacto-modal__close-trigger">{{ _('Cerrar') }}</button>
+            </div>
+
+            <!-- Error state -->
+            <div id="contact-error" class="contacto-modal__error-msg" style="display:none;">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span id="contact-error-text"></span>
+            </div>
+        </div>
+    </div>
+</div>

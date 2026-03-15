@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="{{ lang or 'es' }}" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="{{ meta_description or 'pibiCo - Industrial Precision meets Digital Clarity. Transformamos empresas a través de la tecnología y la consultoría estratégica.' }}">
+    <meta name="keywords" content="{{ meta_keywords or 'pibiCo, consultoría empresarial, transformación digital, IoT industrial, PILoT, gestión empresarial' }}">
+    <meta name="author" content="pibiCo">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="{{ page_title or 'pibiCo - Industrial Precision meets Digital Clarity' }}">
+    <meta property="og:description" content="{{ meta_description or 'Transformamos empresas a través de la tecnología y la consultoría estratégica.' }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ request.url }}">
+    <meta property="og:image" content="{{ url_for('static', path='/img/pibiCo_logo_new.svg') }}">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page_title or 'pibiCo - Industrial Precision meets Digital Clarity' }}">
+    <meta name="twitter:description" content="{{ meta_description or 'Transformamos empresas a través de la tecnología y la consultoría estratégica.' }}">
+    
+    <title>{{ page_title or 'pibiCo - Industrial Precision meets Digital Clarity' }}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', path='/img/favicon.ico') }}">
+    
+    <!-- Local Fonts -->
+    <link rel="stylesheet" href="{{ url_for('static', path='/vendor/fonts/fonts.css') }}">
+
+    <!-- Font Awesome (local) -->
+    <link rel="stylesheet" href="{{ url_for('static', path='/vendor/fontawesome/6.5.1/css/all.min.css') }}">
+    
+    <!-- CSS Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/base.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/header.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/footer.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/themes.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/hero.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/services.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/products.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/clients.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/subsides.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/projects.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/contact.css') }}">
+    
+
+
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="header__container container">
+            <!-- Logo -->
+            <a href="#inicio" class="header__logo">
+                <img src="{{ url_for('static', path='/img/pibiCo_logo_new.svg') }}" alt="pibiCo Logo" class="header__logo-img">
+            </a>
+        </div>
+
+        <!-- Sidebar Navigation (Collapsible) -->
+        <nav class="sidebar" id="sidebar">
+            <!-- Sidebar Header -->
+            <div class="sidebar__header">
+                <span class="sidebar__title">{{ _('pibiCo') }}</span>
+                <span class="sidebar__copyright">{{ _('© 2026') }}</span>
+            </div>
+
+            <!-- Sidebar Toggle -->
+                <div class="sidebar__action-item">
+                    <button class="sidebar__action-btn" id="sidebar-toggle" data-tooltip="{{ _('Menú') }}">
+                        <i class="fa-solid fa-bars sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Menú') }}</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="sidebar__menu">
+                <li class="sidebar__item">
+                    <a href="#inicio" class="sidebar__link active-link" data-tooltip="{{ _('Inicio') }}">
+                        <i class="fa-solid fa-house sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Inicio') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#servicios" class="sidebar__link" data-tooltip="{{ _('Servicios') }}">
+                        <i class="fa-solid fa-briefcase sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Servicios') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#productos" class="sidebar__link" data-tooltip="{{ _('Productos') }}">
+                        <i class="fa-solid fa-box sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Productos') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#clientes" class="sidebar__link" data-tooltip="{{ _('Clientes') }}">
+                        <i class="fa-solid fa-users sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Clientes') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#ayudas" class="sidebar__link" data-tooltip="{{ _('Ayudas') }}">
+                        <i class="fa-solid fa-hand-holding-dollar sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Ayudas') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#proyectos" class="sidebar__link" data-tooltip="{{ _('Proyectos') }}">
+                        <i class="fa-solid fa-diagram-project sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Proyectos') }}</span>
+                    </a>
+                </li>
+                <li class="sidebar__item">
+                    <a href="#contacto" class="sidebar__link" data-tooltip="{{ _('Contacto') }}">
+                        <i class="fa-solid fa-envelope sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Contacto') }}</span>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Sidebar Actions -->
+            <div class="sidebar__actions">
+                <!-- Language Selector -->
+                <div class="sidebar__action-item">
+                    {% set flag_map = {'es': 'es', 'en': 'gb', 'fr': 'fr', 'pt': 'pt', 'de': 'de', 'it': 'it'} %}
+                    <button class="sidebar__action-btn" id="language-btn" data-tooltip="{{ _('Idioma') }}">
+                        <img src="{{ url_for('static', path='/img/flags/' + flag_map.get(lang or 'es', 'es') + '.png') }}" alt="{{ (lang or 'es')|upper }}" class="sidebar__lang-flag">
+                        <span class="sidebar__text">{{ _('Idioma') }}</span>
+                    </button>
+                    <div class="sidebar__dropdown sidebar__dropdown--flags" id="language-dropdown">
+                        <a href="?lang=es" class="sidebar__flag {{ 'active' if lang == 'es' else '' }}" data-lang="es" title="Español"><img src="{{ url_for('static', path='/img/flags/es.png') }}" alt="ES"></a>
+                        <a href="?lang=en" class="sidebar__flag {{ 'active' if lang == 'en' else '' }}" data-lang="en" title="English"><img src="{{ url_for('static', path='/img/flags/gb.png') }}" alt="EN"></a>
+                        <a href="?lang=fr" class="sidebar__flag {{ 'active' if lang == 'fr' else '' }}" data-lang="fr" title="Français"><img src="{{ url_for('static', path='/img/flags/fr.png') }}" alt="FR"></a>
+                        <a href="?lang=pt" class="sidebar__flag {{ 'active' if lang == 'pt' else '' }}" data-lang="pt" title="Português"><img src="{{ url_for('static', path='/img/flags/pt.png') }}" alt="PT"></a>
+                        <a href="?lang=de" class="sidebar__flag {{ 'active' if lang == 'de' else '' }}" data-lang="de" title="Deutsch"><img src="{{ url_for('static', path='/img/flags/de.png') }}" alt="DE"></a>
+                        <a href="?lang=it" class="sidebar__flag {{ 'active' if lang == 'it' else '' }}" data-lang="it" title="Italiano"><img src="{{ url_for('static', path='/img/flags/it.png') }}" alt="IT"></a>
+                    </div>
+                </div>
+
+                <!-- Theme Toggle -->
+                <div class="sidebar__action-item">
+                    <button class="sidebar__action-btn" id="theme-toggle" data-tooltip="{{ _('Tema') }}">
+                        <i class="fa-solid fa-circle-half-stroke sidebar__icon"></i>
+                        <span class="sidebar__text">{{ _('Tema') }}</span>
+                    </button>
+                </div>
+
+            <!-- Sidebar Footer (Legal) -->
+            <div class="sidebar__footer">
+                <a href="#" class="sidebar__legal-link" data-modal="legal">{{ _('Legal') }}</a>
+            </div>
+        </nav>
+
+        <!-- Back to Top Button -->
+        <button class="scroll-top" id="scroll-top" aria-label="{{ _('Volver arriba') }}">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        
+        {% block content %}
+        
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <!-- Footer Top -->
+            <div class="footer__top">
+                <!-- Company Info -->
+                <div class="footer__col footer__col--company">
+                    <div class="footer__logo">
+                        <img src="{{ url_for('static', path='/img/pibiCo_logo_new.svg') }}" alt="pibiCo Logo">
+                    </div>
+                    <p class="footer__tagline">{{ _('Industrial Precision meets Digital Clarity') }}</p>
+                    <p class="footer__description">
+                        {{ _('Transformamos empresas a través de la tecnología y la consultoría estratégica.') }}
+                    </p>
+                    <div class="footer__social">
+                        <a href="https://www.linkedin.com/company/pibico" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/channel/UCZ_aFZHXy-fIXBoyLyHollg" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.pibico.org" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Website">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="footer__location">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        Gijón, Asturias — Spain
+                    </p>
+                </div>
+
+                <!-- Services Links -->
+                <div class="footer__col">
+                    <h4 class="footer__title">{{ _('Servicios') }}</h4>
+                    <ul class="footer__links">
+                        <li><a href="#servicios" class="footer__link">{{ _('Consultoría Empresarial') }}</a></li>
+                        <li><a href="#servicios" class="footer__link">{{ _('Gestión de Proyectos') }}</a></li>
+                    </ul>
+                </div>
+
+                <!-- Products I+D Links -->
+                <div class="footer__col">
+                    <h4 class="footer__title">{{ _('Productos de I+D') }}</h4>
+                    <ul class="footer__links">
+                        <li><a href="#productos" class="footer__link">PILoT</a></li>
+                    </ul>
+                </div>
+
+                <!-- Products Gestion Links -->
+                <div class="footer__col">
+                    <h4 class="footer__title">{{ _('Productos de gestión') }}</h4>
+                    <ul class="footer__links">
+                        <li><a href="#productos" class="footer__link">{{ _('Producto 1') }}</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Links -->
+                <div class="footer__col">
+                    <h4 class="footer__title">{{ _('Contacto') }}</h4>
+                    <ul class="footer__links">
+                        <li>
+                            <a href="mailto:proyectos@pibico.es" class="footer__link">
+                                proyectos@pibico.es
+                            </a>
+                        </li>
+                        <li><a href="#contacto" class="footer__link">{{ _('Formulario de contacto') }}</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    © {{ current_year or '2026' }} pibiCo. {{ _('Todos los derechos reservados.') }}
+                </p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link" data-modal="legal">{{ _('Aviso Legal') }}</a>
+                    <span class="footer__separator">·</span>
+                    <a href="#" class="footer__legal-link" data-modal="privacy">{{ _('Privacidad') }}</a>
+                    <span class="footer__separator">·</span>
+                    <a href="#" class="footer__legal-link" data-modal="cookies">{{ _('Cookies') }}</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Modals -->
+    {% include 'v1/modals/legal.html' %}
+    {% include 'v1/modals/cookies.html' %}
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', path='/js/main.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/navigation.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/theme.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/clients.js') }}"></script>
+    
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

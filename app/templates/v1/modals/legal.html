@@ -1,0 +1,303 @@
+<!-- Legal Modal -->
+<div class="modal" id="legal-modal">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+        <div class="modal__header">
+            <h3 class="modal__title">{{ _('Información Legal') }}</h3>
+            <button class="modal__close" aria-label="{{ _('Cerrar modal') }}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="modal__body">
+            <!-- Aviso Legal -->
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Aviso Legal') }}</h4>
+                
+                <div class="legal__info">
+                    <p><strong>PibiCo Compañía de Inteligencia de Negocio y Control S.L.</strong></p>
+                    <p><strong>CIF:</strong> ESB52567831</p>
+                    <p><strong>{{ _('Domicilio') }}:</strong> Gijón, Asturias, España</p>
+                    <p><strong>Email:</strong> <a href="mailto:proyectos@pibico.es">proyectos@pibico.es</a></p>
+                </div>
+                
+                <p>
+                    {{ _('En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, se informa que el responsable de este sitio web es PibiCo Compañía de Inteligencia de Negocio y Control S.L.') }}
+                </p>
+            </section>
+            
+            <!-- Política de Privacidad -->
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Política de Privacidad') }}</h4>
+                
+                <p>
+                    {{ _('De conformidad con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo (RGPD) y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), PibiCo Compañía de Inteligencia de Negocio y Control S.L. le informa que los datos personales proporcionados serán tratados con la finalidad de gestionar las consultas y solicitudes recibidas.') }}
+                </p>
+                
+                <h5 class="legal__subtitle">{{ _('Conservación de datos') }}</h5>
+                <p>
+                    {{ _('Los datos se conservarán mientras se mantenga la relación comercial o durante los años necesarios para cumplir con las obligaciones legales.') }}
+                </p>
+                
+                <h5 class="legal__subtitle">{{ _('Derechos') }}</h5>
+                <p>
+                    {{ _('Puede ejercer sus derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición dirigiéndose a:') }}
+                </p>
+                <p>
+                    <strong>{{ _('Delegado de Protección de Datos') }}:</strong> 
+                    <a href="mailto:francisco.alaez@pibico.es">francisco.alaez@pibico.es</a>
+                </p>
+            </section>
+            
+            <!-- Propiedad Intelectual -->
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Propiedad Intelectual e Industrial') }}</h4>
+                
+                <p>
+                    {{ _('Todos los contenidos de este sitio web, incluyendo textos, imágenes, marcas, logotipos, combinaciones de colores, estructura y diseño, selección de materiales, software y demás elementos, son propiedad de PibiCo o de terceros, y están protegidos por derechos de propiedad intelectual e industrial.') }}
+                </p>
+                
+                <p>
+                    {{ _('Queda prohibida la reproducción, distribución, comunicación pública o transformación de los contenidos sin autorización expresa de PibiCo.') }}
+                </p>
+            </section>
+            
+            <!-- Responsabilidad -->
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Limitación de Responsabilidad') }}</h4>
+                
+                <p>
+                    {{ _('PibiCo no se hace responsable de los daños y perjuicios que pudieran derivarse de la utilización de la información del sitio web o de la contenida en las redes sociales de PibiCo.') }}
+                </p>
+                
+                <p>
+                    {{ _('PibiCo se reserva el derecho a realizar cambios en el sitio web sin previo aviso, con el objeto de actualizar, añadir, suprimir, corregir o modificar los contenidos del sitio web o de su diseño.') }}
+                </p>
+            </section>
+        </div>
+        
+        <div class="modal__footer">
+            <button class="btn btn--primary modal__close">{{ _('Cerrar') }}</button>
+        </div>
+    </div>
+</div>
+
+<!-- Privacy Modal (Alternative view) -->
+<div class="modal" id="privacy-modal">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+        <div class="modal__header">
+            <h3 class="modal__title">{{ _('Política de Privacidad') }}</h3>
+            <button class="modal__close" aria-label="{{ _('Cerrar modal') }}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="modal__body">
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Responsable del Tratamiento') }}</h4>
+                <div class="legal__info">
+                    <p><strong>PibiCo Compañía de Inteligencia de Negocio y Control S.L.</strong></p>
+                    <p><strong>CIF:</strong> ESB52567831</p>
+                    <p><strong>Email:</strong> <a href="mailto:proyectos@pibico.es">proyectos@pibico.es</a></p>
+                    <p><strong>{{ _('Delegado de Protección de Datos') }}:</strong> <a href="mailto:francisco.alaez@pibico.es">francisco.alaez@pibico.es</a></p>
+                </div>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Finalidad del Tratamiento') }}</h4>
+                <p>{{ _('Los datos personales serán tratados para gestionar las consultas y solicitudes recibidas, así como para mantener la relación comercial establecida.') }}</p>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Legitimación') }}</h4>
+                <p>{{ _('La base legal para el tratamiento es el consentimiento del interesado y la ejecución de un contrato o relación comercial.') }}</p>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Derechos del Usuario') }}</h4>
+                <p>{{ _('Usted tiene derecho a:') }}</p>
+                <ul class="legal__list">
+                    <li>{{ _('Acceder a sus datos personales') }}</li>
+                    <li>{{ _('Solicitar la rectificación de datos inexactos') }}</li>
+                    <li>{{ _('Solicitar la supresión de sus datos') }}</li>
+                    <li>{{ _('Solicitar la limitación del tratamiento') }}</li>
+                    <li>{{ _('Solicitar la portabilidad de sus datos') }}</li>
+                    <li>{{ _('Oponerse al tratamiento') }}</li>
+                    <li>{{ _('Presentar una reclamación ante la Agencia Española de Protección de Datos') }}</li>
+                </ul>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Seguridad') }}</h4>
+                <p>{{ _('PibiCo ha adoptado medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales y evitar su alteración, pérdida, tratamiento o acceso no autorizado.') }}</p>
+            </section>
+        </div>
+        
+        <div class="modal__footer">
+            <button class="btn btn--primary modal__close">{{ _('Cerrar') }}</button>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Modal Styles */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-modal);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md);
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.modal__container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    max-height: 90vh;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-xl);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.modal__title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.modal__close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-text-light);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.modal__close:hover {
+    background-color: var(--color-background);
+    color: var(--color-accent);
+}
+
+.modal__body {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-xl);
+}
+
+.modal__section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.modal__section:last-child {
+    margin-bottom: 0;
+}
+
+.modal__section-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.legal__subtitle {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin-top: var(--spacing-lg);
+    margin-bottom: var(--spacing-sm);
+}
+
+.legal__info {
+    background-color: var(--color-background);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.legal__info p {
+    margin-bottom: var(--spacing-xs);
+}
+
+.legal__info p:last-child {
+    margin-bottom: 0;
+}
+
+.legal__list {
+    margin-left: var(--spacing-lg);
+    margin-top: var(--spacing-sm);
+}
+
+.legal__list li {
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text-light);
+}
+
+.modal__footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--spacing-md);
+    padding: var(--spacing-xl);
+    border-top: 1px solid var(--color-border);
+}
+
+@media screen and (max-width: 768px) {
+    .modal__container {
+        max-height: 95vh;
+    }
+    
+    .modal__header,
+    .modal__body,
+    .modal__footer {
+        padding: var(--spacing-md);
+    }
+    
+    .modal__title {
+        font-size: var(--font-size-xl);
+    }
+}
+</style>

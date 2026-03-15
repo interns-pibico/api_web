@@ -1,0 +1,844 @@
+# Portuguese translations for pibiCo Web.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the pibiCo Web project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pibiCo Web 1.0.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-02-06 13:59+0000\n"
+"PO-Revision-Date: 2026-02-06 13:59+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: pt\n"
+"Language-Team: pt <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: app/templates/v1/base.html:65
+msgid "pibiCo"
+msgstr "pibiCo"
+
+#: app/templates/v1/base.html:66
+msgid "© 2026"
+msgstr "© 2026"
+
+#: app/templates/v1/base.html:71 app/templates/v1/base.html:73
+msgid "Menú"
+msgstr "Menu"
+
+#: app/templates/v1/base.html:81 app/templates/v1/base.html:83
+msgid "Inicio"
+msgstr "Início"
+
+#: app/templates/v1/base.html:87 app/templates/v1/base.html:89
+#: app/templates/v1/base.html:215
+msgid "Servicios"
+msgstr "Serviços"
+
+#: app/templates/v1/base.html:93 app/templates/v1/base.html:95
+msgid "Productos"
+msgstr "Produtos"
+
+#: app/templates/v1/base.html:99 app/templates/v1/base.html:101
+msgid "Clientes"
+msgstr "Clientes"
+
+#: app/templates/v1/base.html:105 app/templates/v1/base.html:107
+msgid "Ayudas"
+msgstr "Apoios"
+
+#: app/templates/v1/base.html:111 app/templates/v1/base.html:113
+msgid "Proyectos"
+msgstr "Projetos"
+
+#: app/templates/v1/base.html:117 app/templates/v1/base.html:119
+#: app/templates/v1/base.html:240
+msgid "Contacto"
+msgstr "Contacto"
+
+#: app/templates/v1/base.html:129 app/templates/v1/base.html:131
+msgid "Idioma"
+msgstr "Idioma"
+
+#: app/templates/v1/base.html:145 app/templates/v1/base.html:147
+msgid "Tema"
+msgstr "Tema"
+
+#: app/templates/v1/base.html:153
+msgid "Legal"
+msgstr "Legal"
+
+#: app/templates/v1/base.html:158
+msgid "Volver arriba"
+msgstr "Voltar ao topo"
+
+#: app/templates/v1/base.html:181
+msgid "Industrial Precision meets Digital Clarity"
+msgstr "Precisão industrial encontra clareza digital"
+
+#: app/templates/v1/base.html:183
+msgid ""
+"Transformamos empresas a través de la tecnología y la consultoría "
+"estratégica."
+msgstr "Transformamos empresas através da tecnologia e da consultoria estratégica."
+
+#: app/templates/v1/base.html:217
+msgid "Consultoría Empresarial"
+msgstr "Consultoria empresarial"
+
+#: app/templates/v1/base.html:218
+msgid "Gestión de Proyectos"
+msgstr "Gestão de projetos"
+
+#: app/templates/v1/base.html:224
+msgid "Productos de I+D"
+msgstr "Produtos de I&D"
+
+#: app/templates/v1/base.html:232
+msgid "Productos de gestión"
+msgstr "Produtos de gestão"
+
+#: app/templates/v1/base.html:234
+msgid "Producto 1"
+msgstr "Produto 1"
+
+#: app/templates/v1/base.html:247
+msgid "Formulario de contacto"
+msgstr "Formulário de contacto"
+
+#: app/templates/v1/base.html:255
+msgid "Todos los derechos reservados."
+msgstr "Todos os direitos reservados."
+
+#: app/templates/v1/base.html:258 app/templates/v1/modals/legal.html:18
+msgid "Aviso Legal"
+msgstr "Aviso legal"
+
+#: app/templates/v1/base.html:260
+msgid "Privacidad"
+msgstr "Privacidade"
+
+#: app/templates/v1/base.html:262
+msgid "Cookies"
+msgstr "Cookies"
+
+#: app/templates/v1/modals/cookies.html:6
+msgid "Política de Cookies"
+msgstr "Política de cookies"
+
+#: app/templates/v1/modals/cookies.html:7 app/templates/v1/modals/legal.html:7
+#: app/templates/v1/modals/legal.html:94
+msgid "Cerrar modal"
+msgstr "Fechar janela"
+
+#: app/templates/v1/modals/cookies.html:17
+msgid "¿Qué son las cookies?"
+msgstr "O que são cookies?"
+
+#: app/templates/v1/modals/cookies.html:19
+msgid ""
+"Las cookies son pequeños archivos de texto que se almacenan en su "
+"dispositivo cuando visita un sitio web. Nos ayudan a mejorar su "
+"experiencia de navegación y analizar el uso del sitio."
+msgstr ""
+"Os cookies são pequenos ficheiros de texto armazenados no seu dispositivo"
+" quando visita um site. Ajudam-nos a melhorar a sua experiência de "
+"navegação e a analisar a utilização do site."
+
+#: app/templates/v1/modals/cookies.html:24
+msgid "Tipos de cookies que utilizamos"
+msgstr "Tipos de cookies que utilizamos"
+
+#: app/templates/v1/modals/cookies.html:32
+msgid "Cookies necesarias"
+msgstr "Cookies necessários"
+
+#: app/templates/v1/modals/cookies.html:34
+msgid "Obligatorias"
+msgstr "Obrigatórios"
+
+#: app/templates/v1/modals/cookies.html:37
+msgid ""
+"Esenciales para el funcionamiento del sitio web. Permiten funciones "
+"básicas como la navegación de páginas y el acceso a áreas seguras. El "
+"sitio no puede funcionar correctamente sin estas cookies."
+msgstr ""
+"Essenciais para o funcionamento do site. Permitem funções básicas como a "
+"navegação entre páginas e o acesso a áreas seguras. O site não pode "
+"funcionar corretamente sem estes cookies."
+
+#: app/templates/v1/modals/cookies.html:40
+msgid "Identificador de sesión"
+msgstr "Identificador de sessão"
+
+#: app/templates/v1/modals/cookies.html:41
+msgid "Protección contra ataques CSRF"
+msgstr "Proteção contra ataques CSRF"
+
+#: app/templates/v1/modals/cookies.html:52
+msgid "Cookies de preferencias"
+msgstr "Cookies de preferências"
+
+#: app/templates/v1/modals/cookies.html:54
+#: app/templates/v1/modals/cookies.html:75
+msgid "Opcional"
+msgstr "Opcional"
+
+#: app/templates/v1/modals/cookies.html:57
+msgid ""
+"Recuerdan sus preferencias de configuración (tema claro/oscuro, idioma) "
+"para mejorar su experiencia en visitas futuras."
+msgstr ""
+"Memorizam as suas preferências de configuração (tema claro/escuro, "
+"idioma) para melhorar a sua experiência em visitas futuras."
+
+#: app/templates/v1/modals/cookies.html:60
+msgid "Preferencia de tema (claro/oscuro)"
+msgstr "Preferência de tema (claro/escuro)"
+
+#: app/templates/v1/modals/cookies.html:61
+msgid "Idioma seleccionado"
+msgstr "Idioma selecionado"
+
+#: app/templates/v1/modals/cookies.html:73
+msgid "Cookies analíticas"
+msgstr "Cookies analíticos"
+
+#: app/templates/v1/modals/cookies.html:78
+msgid ""
+"Nos ayudan a entender cómo los visitantes interactúan con el sitio web, "
+"recopilando información de forma anónima sobre páginas visitadas y tiempo"
+" de navegación."
+msgstr ""
+"Ajudam-nos a compreender como os visitantes interagem com o site, "
+"recolhendo informações de forma anónima sobre páginas visitadas e tempo "
+"de navegação."
+
+#: app/templates/v1/modals/cookies.html:81
+msgid "Google Analytics - Identificador único"
+msgstr "Google Analytics - Identificador único"
+
+#: app/templates/v1/modals/cookies.html:82
+msgid "Google Analytics - Sesión de usuario"
+msgstr "Google Analytics - Sessão de utilizador"
+
+#: app/templates/v1/modals/cookies.html:88
+msgid "Gestión de cookies"
+msgstr "Gestão de cookies"
+
+#: app/templates/v1/modals/cookies.html:90
+msgid ""
+"Puede configurar o rechazar las cookies en cualquier momento. La retirada"
+" del consentimiento no afectará a la licitud del tratamiento basado en el"
+" consentimiento previo."
+msgstr ""
+"Pode configurar ou rejeitar os cookies a qualquer momento. A retirada do "
+"consentimento não afetará a licitude do tratamento baseado no "
+"consentimento prévio."
+
+#: app/templates/v1/modals/cookies.html:93
+msgid ""
+"También puede configurar su navegador para rechazar cookies. Sin embargo,"
+" esto puede afectar a la funcionalidad del sitio."
+msgstr ""
+"Também pode configurar o seu navegador para rejeitar cookies. No entanto,"
+" isso pode afetar a funcionalidade do site."
+
+#: app/templates/v1/modals/cookies.html:98
+msgid "Más información"
+msgstr "Mais informações"
+
+#: app/templates/v1/modals/cookies.html:100
+msgid ""
+"Para más información sobre cómo utilizamos las cookies y sus derechos, "
+"consulte nuestra"
+msgstr ""
+"Para mais informações sobre como utilizamos os cookies e os seus "
+"direitos, consulte a nossa"
+
+#: app/templates/v1/modals/cookies.html:101
+#: app/templates/v1/modals/legal.html:34 app/templates/v1/modals/legal.html:93
+msgid "Política de Privacidad"
+msgstr "Política de privacidade"
+
+#: app/templates/v1/modals/cookies.html:107
+#: app/templates/v1/modals/legal.html:83 app/templates/v1/modals/legal.html:144
+#: app/templates/v1/products/product_detail.html:7
+msgid "Cerrar"
+msgstr "Fechar"
+
+#: app/templates/v1/modals/cookies.html:108
+msgid "Aceptar todas"
+msgstr "Aceitar todos"
+
+#: app/templates/v1/modals/cookies.html:128
+msgid "Utilizamos cookies"
+msgstr "Utilizamos cookies"
+
+#: app/templates/v1/modals/cookies.html:130
+msgid ""
+"Usamos cookies para mejorar tu experiencia. Puedes seleccionar qué "
+"cookies aceptar."
+msgstr ""
+"Utilizamos cookies para melhorar a sua experiência. Pode selecionar quais"
+" cookies aceitar."
+
+#: app/templates/v1/modals/cookies.html:136
+msgid "Gestionar cookies"
+msgstr "Gerir cookies"
+
+#: app/templates/v1/modals/cookies.html:137
+msgid "Rechazar"
+msgstr "Rejeitar"
+
+#: app/templates/v1/modals/cookies.html:138
+msgid "Aceptar todo"
+msgstr "Aceitar todos"
+
+#: app/templates/v1/modals/legal.html:6
+msgid "Información Legal"
+msgstr "Informação legal"
+
+#: app/templates/v1/modals/legal.html:23
+msgid "Domicilio"
+msgstr "Sede"
+
+#: app/templates/v1/modals/legal.html:28
+msgid ""
+"En cumplimiento con el deber de información recogido en artículo 10 de la"
+" Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la "
+"Información y del Comercio Electrónico, se informa que el responsable de "
+"este sitio web es PibiCo Compañía de Inteligencia de Negocio y Control "
+"S.L."
+msgstr ""
+"Em cumprimento do dever de informação previsto no artigo 10 da Lei "
+"34/2002, de 11 de julho, dos Serviços da Sociedade da Informação e do "
+"Comércio Eletrónico, informa-se que o responsável deste site é PibiCo "
+"Compañía de Inteligencia de Negocio y Control S.L."
+
+#: app/templates/v1/modals/legal.html:37
+msgid ""
+"De conformidad con lo establecido en el Reglamento (UE) 2016/679 del "
+"Parlamento Europeo y del Consejo (RGPD) y la Ley Orgánica 3/2018, de "
+"Protección de Datos Personales y garantía de los derechos digitales "
+"(LOPDGDD), PibiCo Compañía de Inteligencia de Negocio y Control S.L. le "
+"informa que los datos personales proporcionados serán tratados con la "
+"finalidad de gestionar las consultas y solicitudes recibidas."
+msgstr ""
+"Em conformidade com o Regulamento (UE) 2016/679 do Parlamento Europeu e "
+"do Conselho (RGPD) e a Lei Orgânica 3/2018, de Proteção de Dados Pessoais"
+" e garantia dos direitos digitais (LOPDGDD), PibiCo Compañía de "
+"Inteligencia de Negocio y Control S.L. informa que os dados pessoais "
+"fornecidos serão tratados com a finalidade de gerir as consultas e "
+"pedidos recebidos."
+
+#: app/templates/v1/modals/legal.html:40
+msgid "Conservación de datos"
+msgstr "Conservação de dados"
+
+#: app/templates/v1/modals/legal.html:42
+msgid ""
+"Los datos se conservarán mientras se mantenga la relación comercial o "
+"durante los años necesarios para cumplir con las obligaciones legales."
+msgstr ""
+"Os dados serão conservados enquanto se mantiver a relação comercial ou "
+"durante os anos necessários para cumprir as obrigações legais."
+
+#: app/templates/v1/modals/legal.html:45
+msgid "Derechos"
+msgstr "Direitos"
+
+#: app/templates/v1/modals/legal.html:47
+msgid ""
+"Puede ejercer sus derechos de acceso, rectificación, supresión, "
+"limitación, portabilidad y oposición dirigiéndose a:"
+msgstr ""
+"Pode exercer os seus direitos de acesso, retificação, eliminação, "
+"limitação, portabilidade e oposição dirigindo-se a:"
+
+#: app/templates/v1/modals/legal.html:50 app/templates/v1/modals/legal.html:109
+msgid "Delegado de Protección de Datos"
+msgstr "Encarregado de proteção de dados"
+
+#: app/templates/v1/modals/legal.html:57
+msgid "Propiedad Intelectual e Industrial"
+msgstr "Propriedade intelectual e industrial"
+
+#: app/templates/v1/modals/legal.html:60
+msgid ""
+"Todos los contenidos de este sitio web, incluyendo textos, imágenes, "
+"marcas, logotipos, combinaciones de colores, estructura y diseño, "
+"selección de materiales, software y demás elementos, son propiedad de "
+"PibiCo o de terceros, y están protegidos por derechos de propiedad "
+"intelectual e industrial."
+msgstr ""
+"Todos os conteúdos deste site, incluindo textos, imagens, marcas, "
+"logótipos, combinações de cores, estrutura e design, seleção de "
+"materiais, software e outros elementos, são propriedade da PibiCo ou de "
+"terceiros e estão protegidos por direitos de propriedade intelectual e "
+"industrial."
+
+#: app/templates/v1/modals/legal.html:64
+msgid ""
+"Queda prohibida la reproducción, distribución, comunicación pública o "
+"transformación de los contenidos sin autorización expresa de PibiCo."
+msgstr ""
+"É proibida a reprodução, distribuição, comunicação pública ou "
+"transformação dos conteúdos sem autorização expressa da PibiCo."
+
+#: app/templates/v1/modals/legal.html:70
+msgid "Limitación de Responsabilidad"
+msgstr "Limitação de responsabilidade"
+
+#: app/templates/v1/modals/legal.html:73
+msgid ""
+"PibiCo no se hace responsable de los daños y perjuicios que pudieran "
+"derivarse de la utilización de la información del sitio web o de la "
+"contenida en las redes sociales de PibiCo."
+msgstr ""
+"A PibiCo não se responsabiliza pelos danos que possam resultar da "
+"utilização das informações do site ou das contidas nas redes sociais da "
+"PibiCo."
+
+#: app/templates/v1/modals/legal.html:77
+msgid ""
+"PibiCo se reserva el derecho a realizar cambios en el sitio web sin "
+"previo aviso, con el objeto de actualizar, añadir, suprimir, corregir o "
+"modificar los contenidos del sitio web o de su diseño."
+msgstr ""
+"A PibiCo reserva-se o direito de efetuar alterações no site sem aviso "
+"prévio, com o objetivo de atualizar, adicionar, eliminar, corrigir ou "
+"modificar os conteúdos ou o design do site."
+
+#: app/templates/v1/modals/legal.html:104
+msgid "Responsable del Tratamiento"
+msgstr "Responsável pelo tratamento"
+
+#: app/templates/v1/modals/legal.html:114
+msgid "Finalidad del Tratamiento"
+msgstr "Finalidade do tratamento"
+
+#: app/templates/v1/modals/legal.html:115
+msgid ""
+"Los datos personales serán tratados para gestionar las consultas y "
+"solicitudes recibidas, así como para mantener la relación comercial "
+"establecida."
+msgstr ""
+"Os dados pessoais serão tratados para gerir as consultas e pedidos "
+"recebidos, bem como para manter a relação comercial estabelecida."
+
+#: app/templates/v1/modals/legal.html:119
+msgid "Legitimación"
+msgstr "Base jurídica"
+
+#: app/templates/v1/modals/legal.html:120
+msgid ""
+"La base legal para el tratamiento es el consentimiento del interesado y "
+"la ejecución de un contrato o relación comercial."
+msgstr ""
+"A base jurídica para o tratamento é o consentimento do titular dos dados "
+"e a execução de um contrato ou relação comercial."
+
+#: app/templates/v1/modals/legal.html:124
+msgid "Derechos del Usuario"
+msgstr "Direitos do utilizador"
+
+#: app/templates/v1/modals/legal.html:125
+msgid "Usted tiene derecho a:"
+msgstr "Tem o direito de:"
+
+#: app/templates/v1/modals/legal.html:127
+msgid "Acceder a sus datos personales"
+msgstr "Aceder aos seus dados pessoais"
+
+#: app/templates/v1/modals/legal.html:128
+msgid "Solicitar la rectificación de datos inexactos"
+msgstr "Solicitar a retificação de dados inexatos"
+
+#: app/templates/v1/modals/legal.html:129
+msgid "Solicitar la supresión de sus datos"
+msgstr "Solicitar a eliminação dos seus dados"
+
+#: app/templates/v1/modals/legal.html:130
+msgid "Solicitar la limitación del tratamiento"
+msgstr "Solicitar a limitação do tratamento"
+
+#: app/templates/v1/modals/legal.html:131
+msgid "Solicitar la portabilidad de sus datos"
+msgstr "Solicitar a portabilidade dos seus dados"
+
+#: app/templates/v1/modals/legal.html:132
+msgid "Oponerse al tratamiento"
+msgstr "Opor-se ao tratamento"
+
+#: app/templates/v1/modals/legal.html:133
+msgid "Presentar una reclamación ante la Agencia Española de Protección de Datos"
+msgstr "Apresentar uma reclamação junto da Agência Espanhola de Proteção de Dados"
+
+#: app/templates/v1/modals/legal.html:138
+msgid "Seguridad"
+msgstr "Segurança"
+
+#: app/templates/v1/modals/legal.html:139
+msgid ""
+"PibiCo ha adoptado medidas técnicas y organizativas necesarias para "
+"garantizar la seguridad de los datos personales y evitar su alteración, "
+"pérdida, tratamiento o acceso no autorizado."
+msgstr ""
+"A PibiCo adotou as medidas técnicas e organizativas necessárias para "
+"garantir a segurança dos dados pessoais e evitar a sua alteração, perda, "
+"tratamento ou acesso não autorizado."
+
+#: app/templates/v1/partials/clients.html:8
+msgid "CONFIAN EN NOSOTROS"
+msgstr "CONFIAM EM NÓS"
+
+#: app/templates/v1/partials/clients.html:9
+msgid "Colaboramos con empresas"
+msgstr "Colaboramos com empresas"
+
+#: app/templates/v1/partials/clients.html:18
+#: app/templates/v1/partials/clients.html:27
+#: app/templates/v1/partials/clients.html:36
+#: app/templates/v1/partials/clients.html:45
+#: app/templates/v1/partials/clients.html:54
+#: app/templates/v1/partials/clients.html:63
+#: app/templates/v1/partials/clients.html:72
+#: app/templates/v1/partials/clients.html:81
+#: app/templates/v1/partials/clients.html:90
+#: app/templates/v1/partials/clients.html:99
+#: app/templates/v1/partials/clients.html:108
+#: app/templates/v1/partials/clients.html:123
+#: app/templates/v1/partials/clients.html:138
+#: app/templates/v1/partials/clients.html:147
+#: app/templates/v1/partials/clients.html:156
+#: app/templates/v1/partials/clients.html:165
+#: app/templates/v1/partials/clients.html:174
+#: app/templates/v1/partials/clients.html:183
+#: app/templates/v1/partials/clients.html:198
+#: app/templates/v1/partials/clients.html:209
+#: app/templates/v1/partials/clients.html:218
+#: app/templates/v1/partials/clients.html:227
+#: app/templates/v1/partials/clients.html:236
+#: app/templates/v1/partials/clients.html:245
+#: app/templates/v1/partials/clients.html:254
+#: app/templates/v1/partials/clients.html:263
+#: app/templates/v1/partials/clients.html:272
+#: app/templates/v1/partials/clients.html:281
+#: app/templates/v1/partials/clients.html:290
+#: app/templates/v1/partials/clients.html:299
+#: app/templates/v1/partials/clients.html:314
+#: app/templates/v1/partials/clients.html:329
+#: app/templates/v1/partials/clients.html:338
+#: app/templates/v1/partials/clients.html:347
+#: app/templates/v1/partials/clients.html:356
+#: app/templates/v1/partials/clients.html:365
+#: app/templates/v1/partials/clients.html:374
+#: app/templates/v1/partials/clients.html:389
+msgid "Visitar web"
+msgstr "Visitar site"
+
+#: app/templates/v1/partials/hero.html:8
+msgid "LA EXPERIENCIA PASADA..."
+msgstr "A EXPERIÊNCIA PASSADA..."
+
+#: app/templates/v1/partials/hero.html:9
+msgid "EL MOTOR DE NUESTRO FUTURO"
+msgstr "O MOTOR DO NOSSO FUTURO"
+
+#: app/templates/v1/partials/hero.html:11
+msgid "Transformando ideas en soluciones"
+msgstr "Transformar ideias em soluções"
+
+#: app/templates/v1/partials/hero.html:12
+msgid ""
+"Soluciones de gestión empresarial y tecnología digital a medida. "
+"Trabajamos con empresas que buscan resultados efectivos, fiables y "
+"transparentes"
+msgstr ""
+"Soluções de gestão empresarial e tecnologia digital à medida. Trabalhamos"
+" com empresas que procuram resultados eficazes, fiáveis e transparentes"
+
+#: app/templates/v1/partials/hero.html:14
+msgid "Explorar Servicios"
+msgstr "Explorar serviços"
+
+#: app/templates/v1/partials/hero.html:15
+msgid "Hablemos"
+msgstr "Falemos"
+
+#: app/templates/v1/partials/services.html:6
+msgid "NUESTROS SERVICIOS"
+msgstr "OS NOSSOS SERVIÇOS"
+
+#: app/templates/v1/partials/services.html:7
+msgid "Soluciones integrales para la transformación de tu empresa"
+msgstr "Soluções integrais para a transformação da sua empresa"
+
+#: app/templates/v1/partials/services.html:16
+msgid "Asesoría Empresarial"
+msgstr "Consultoria empresarial"
+
+#: app/templates/v1/partials/services.html:23
+msgid "Planificación Estratégica"
+msgstr "Planeamento estratégico"
+
+#: app/templates/v1/partials/services.html:26
+msgid "Definición de objetivos y estrategias de crecimiento sostenible."
+msgstr "Definição de objetivos e estratégias de crescimento sustentável."
+
+#: app/templates/v1/partials/services.html:33
+msgid "Gestión de Conflictos"
+msgstr "Gestão de conflitos"
+
+#: app/templates/v1/partials/services.html:36
+msgid "Mediación y resolución de conflictos empresariales y societarios."
+msgstr "Mediação e resolução de conflitos empresariais e societários."
+
+#: app/templates/v1/partials/services.html:43
+msgid "Análisis Forense de Proyectos"
+msgstr "Análise forense de projetos"
+
+#: app/templates/v1/partials/services.html:46
+msgid "Investigación y diagnóstico de proyectos fallidos o en crisis."
+msgstr "Investigação e diagnóstico de projetos falhados ou em crise."
+
+#: app/templates/v1/partials/services.html:53
+msgid "Optimización de Procesos"
+msgstr "Otimização de processos"
+
+#: app/templates/v1/partials/services.html:56
+msgid "Mejora continua de la eficiencia operativa."
+msgstr "Melhoria contínua da eficiência operacional."
+
+#: app/templates/v1/partials/services.html:63
+msgid "Desarrollo de Negocio"
+msgstr "Desenvolvimento de negócio"
+
+#: app/templates/v1/partials/services.html:66
+msgid "Estrategias de expansión y crecimiento empresarial."
+msgstr "Estratégias de expansão e crescimento empresarial."
+
+#: app/templates/v1/partials/services.html:73
+msgid "Captación de Clientes"
+msgstr "Captação de clientes"
+
+#: app/templates/v1/partials/services.html:76
+msgid "Búsqueda y adquisición de nuevos clientes y oportunidades de negocio."
+msgstr "Procura e aquisição de novos clientes e oportunidades de negócio."
+
+#: app/templates/v1/partials/services.html:87
+msgid "Ideas que iluminan"
+msgstr "Ideias que iluminam"
+
+#: app/templates/v1/partials/services.html:95
+msgid "Soluciones Tecnológicas"
+msgstr "Soluções tecnológicas"
+
+#: app/templates/v1/partials/services.html:102
+msgid "Gestión Empresarial Integrada"
+msgstr "Gestão empresarial integrada"
+
+#: app/templates/v1/partials/services.html:105
+msgid "Todas las herramientas de gestión en una única plataforma unificada."
+msgstr "Todas as ferramentas de gestão numa única plataforma unificada."
+
+#: app/templates/v1/partials/services.html:112
+msgid "Transformación Digital"
+msgstr "Transformação digital"
+
+#: app/templates/v1/partials/services.html:115
+msgid "Modernización de sistemas y procesos empresariales."
+msgstr "Modernização de sistemas e processos empresariais."
+
+#: app/templates/v1/partials/services.html:122
+msgid "IoT Industrial"
+msgstr "IoT industrial"
+
+#: app/templates/v1/partials/services.html:125
+msgid "Conectividad y automatización para la industria 4.0."
+msgstr "Conectividade e automatização para a indústria 4.0."
+
+#: app/templates/v1/partials/services.html:132
+msgid "Inteligencia Artificial"
+msgstr "Inteligência artificial"
+
+#: app/templates/v1/partials/services.html:135
+msgid "Soluciones de IA aplicadas a problemas reales de negocio."
+msgstr "Soluções de IA aplicadas a problemas reais de negócio."
+
+#: app/templates/v1/partials/services.html:142
+msgid "Desarrollo a Medida"
+msgstr "Desenvolvimento à medida"
+
+#: app/templates/v1/partials/services.html:145
+msgid "Software personalizado para necesidades específicas."
+msgstr "Software personalizado para necessidades específicas."
+
+#: app/templates/v1/partials/subsides.html:4
+msgid "AYUDAS Y SUBVENCIONES"
+msgstr "APOIOS E SUBVENÇÕES"
+
+#: app/templates/v1/partials/subsides.html:5
+msgid "Proyectos Cofinanciados"
+msgstr "Projetos cofinanciados"
+
+#: app/templates/v1/products/product_detail.html:13
+msgid "Producto Tecnológico"
+msgstr "Produto tecnológico"
+
+#: app/templates/v1/products/product_detail.html:15
+#: app/templates/v1/products/products.html:23
+msgid "Processes with Internet or Localnet of Things"
+msgstr "Processes with Internet or Localnet of Things"
+
+#: app/templates/v1/products/product_detail.html:27
+msgid "Qué es PILoT"
+msgstr "O que é o PILoT"
+
+#: app/templates/v1/products/product_detail.html:29
+msgid ""
+"PILoT es una solución integral hardware + software diseñada para PYMEs "
+"que integra dispositivos IoT industriales."
+msgstr ""
+"O PILoT é uma solução integral hardware + software concebida para PMEs "
+"que integra dispositivos IoT industriais."
+
+#: app/templates/v1/products/product_detail.html:30
+msgid "Creemos que la tecnología debe adaptarse a tu negocio, no al revés."
+msgstr ""
+"Acreditamos que a tecnologia deve adaptar-se ao seu negócio, não o "
+"contrário."
+
+#: app/templates/v1/products/product_detail.html:31
+msgid ""
+"Por eso PILoT se personaliza completamente según tus necesidades y forma "
+"de trabajar. No buscamos cambiar tu negocio, sino hacerte más eficiente "
+"con herramientas a tu medida."
+msgstr ""
+"Por isso o PILoT é totalmente personalizado segundo as suas necessidades "
+"e forma de trabalhar. Não procuramos mudar o seu negócio, mas torná-lo "
+"mais eficiente com ferramentas à sua medida."
+
+#: app/templates/v1/products/product_detail.html:37
+msgid "Características principales"
+msgstr "Características principais"
+
+#: app/templates/v1/products/product_detail.html:41
+msgid "Multiusuario, multiempresa, multiidioma y multidivisa"
+msgstr "Multiutilizador, multiempresa, multilingue e multidivisa"
+
+#: app/templates/v1/products/product_detail.html:45
+msgid "Tecnología open-source (Python, Web)"
+msgstr "Tecnologia open-source (Python, Web)"
+
+#: app/templates/v1/products/product_detail.html:49
+msgid "Funciona en local sin conexión a Internet"
+msgstr "Funciona localmente sem ligação à Internet"
+
+#: app/templates/v1/products/product_detail.html:53
+msgid "Integración de sensores IoT industriales"
+msgstr "Integração de sensores IoT industriais"
+
+#: app/templates/v1/products/product_detail.html:57
+msgid "Gestión documental, RRHH, materiales y equipos"
+msgstr "Gestão documental, RH, materiais e equipamentos"
+
+#: app/templates/v1/products/product_detail.html:61
+msgid "Portal web, tienda y portal de proveedores integrado"
+msgstr "Portal web, loja e portal de fornecedores integrado"
+
+#: app/templates/v1/products/product_detail.html:65
+msgid "Mejora continua con IA explicable"
+msgstr "Melhoria contínua com IA explicável"
+
+#: app/templates/v1/products/product_detail.html:76
+msgid "Sectores de aplicación"
+msgstr "Setores de aplicação"
+
+#: app/templates/v1/products/product_detail.html:78
+msgid "Metalmecánico"
+msgstr "Metalomecânico"
+
+#: app/templates/v1/products/product_detail.html:79
+msgid "Construcción"
+msgstr "Construção"
+
+#: app/templates/v1/products/product_detail.html:80
+msgid "Agroalimentario"
+msgstr "Agroalimentar"
+
+#: app/templates/v1/products/product_detail.html:81
+msgid "Salud"
+msgstr "Saúde"
+
+#: app/templates/v1/products/product_detail.html:82
+msgid "Reciclaje"
+msgstr "Reciclagem"
+
+#: app/templates/v1/products/product_detail.html:83
+msgid "Marítimo"
+msgstr "Marítimo"
+
+#: app/templates/v1/products/product_detail.html:84
+msgid "Medioambiente"
+msgstr "Ambiente"
+
+#: app/templates/v1/products/product_detail.html:90
+msgid "Validación"
+msgstr "Validação"
+
+#: app/templates/v1/products/product_detail.html:96
+msgid "Presentación del prototipo en Madrid"
+msgstr "Apresentação do protótipo em Madrid"
+
+#: app/templates/v1/products/product_detail.html:103
+msgid "Ganador de los 3 Retos IoT Internacionales"
+msgstr "Vencedor dos 3 desafios IoT internacionais"
+
+#: app/templates/v1/products/product_detail.html:110
+msgid "Subvención Empresa Base Tecnológica"
+msgstr "Subvenção empresa de base tecnológica"
+
+#: app/templates/v1/products/product_detail.html:118
+msgid "Implantaciones"
+msgstr "Implantações"
+
+#: app/templates/v1/products/product_detail.html:148
+msgid "Ver Demo"
+msgstr "Ver demo"
+
+#: app/templates/v1/products/product_detail.html:152
+msgid "Solicitar información"
+msgstr "Solicitar informação"
+
+#: app/templates/v1/products/products.html:6
+msgid "PRODUCTOS"
+msgstr "PRODUTOS"
+
+#: app/templates/v1/products/products.html:7
+msgid "Tecnología ensamblada a medida"
+msgstr "Tecnologia montada à medida"
+
+#: app/templates/v1/products/products.html:32
+msgid "Monitoreo y control inteligente de procesos industriales en tiempo real."
+msgstr ""
+"Monitorização e controlo inteligente de processos industriais em tempo "
+"real."
+
+#: app/templates/v1/products/products.html:37
+msgid "La tecnología se adapta a tu negocio, no al revés."
+msgstr "A tecnologia adapta-se ao seu negócio, não o contrário."
+
+#: app/templates/v1/products/products.html:38
+msgid "Personalización total según tus necesidades."
+msgstr "Personalização total segundo as suas necessidades."
+
+#: app/templates/v1/products/products.html:43
+msgid "Ver producto"
+msgstr "Ver produto"
+

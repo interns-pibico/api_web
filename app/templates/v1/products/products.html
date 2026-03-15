@@ -1,0 +1,56 @@
+<!-- Productos Section -->
+<section class="productos section" id="productos">
+    <div class="productos__container container">
+        <!-- Section Header -->
+        <div class="productos__header">
+            <h2 class="productos__title">{{ _('PRODUCTOS') }}</h2>
+            <p class="productos__subtitle">{{ _('Tecnología ensamblada a medida') }}</p>
+        </div>
+
+        <!-- Productos Grid: Card + Three.js -->
+        <div class="productos__grid">
+            <!-- Producto Card - PILoT -->
+            <div class="producto-card" data-animate>
+                <!-- Icono superior -->
+                <div class="producto-card__icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <!-- Título -->
+                <h3 class="producto-card__title">PILoT</h3>
+
+                <!-- Tagline -->
+                <p class="producto-card__tagline">{{ _('Processes with Internet or Localnet of Things') }}</p>
+
+                <!-- Imagen/Diagrama -->
+                <div class="producto-card__image">
+                    <img src="{{ url_for('static', path='/img/pilot/pilotBase.png') }}" alt="PILoT Base" class="producto-card__img">
+                </div>
+
+                <!-- Descripción -->
+                <p class="producto-card__description">
+                    {{ _('Monitoreo y control inteligente de procesos industriales en tiempo real.') }}
+                </p>
+
+                <!-- Highlight -->
+                <p class="producto-card__highlight">
+                    {{ _('La tecnología se adapta a tu negocio, no al revés.') }}<br>
+                    {{ _('Personalización total según tus necesidades.') }}
+                </p>
+
+                <!-- Botón -->
+                <button class="producto-card__btn" data-producto="pilot">
+                    {{ _('Ver producto') }}
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Three.js Container (Lado derecho) -->
+            <div class="productos__threejs-container" id="productos-threejs">
+                <!-- Aquí irá tu elemento Three.js para productos -->
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Modal de producto -->
+{% include 'v1/products/product_detail.html' %}

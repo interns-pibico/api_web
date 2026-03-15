@@ -1,0 +1,20 @@
+{% extends "v1/base.html" %}
+
+{% block content %}
+    {% include 'v1/partials/hero.html' %}
+    {% include 'v1/partials/services.html' %}
+    {% include 'v1/products/products.html' %}
+    {% include 'v1/partials/clients.html' %}
+    {% include 'v1/partials/subsides.html' %}
+    {% include 'v1/projects/portfolio.html' %}
+    {% include 'v1/contact/contact.html' %}
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', path='/vendor/three/r128/three.min.js') }}"></script>
+<script src="{{ url_for('static', path='/js/hero-particles.js') }}"></script>
+<script src="{{ url_for('static', path='/js/products-scene.js') }}"></script>
+<script src="{{ url_for('static', path='/js/bulb.js') }}"></script>
+<script src="{{ url_for('static', path='/js/projects.js') }}"></script>
+<script src="{{ url_for('static', path='/js/contact.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,415 @@
+/* ========================================
+   CLIENTES SECTION CSS - pibiCo
+   Infinite scroll carousel (Stock ticker style)
+   ======================================== */
+
+.clientes {
+    background-color: #1a1a2e;
+    padding: var(--spacing-2xl) 0;
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+.clientes__container {
+    max-width: 100%;
+    padding: 0;
+}
+
+/* Section Header (inside carousel, fixed) */
+.clientes__header {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    padding: 0 var(0.5rem);
+}
+
+.clientes__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.clientes__subtitle {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-6xl);
+    font-weight: var(--font-weight-semibold);
+    color: #fff;
+    letter-spacing: -0.03em;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+/* ========================================
+   INFINITE SCROLL CAROUSEL
+   ======================================== */
+
+.clientes__carousel {
+    position: relative;
+    width: 100%;
+    overflow-x: clip;
+    overflow-y: visible;
+    background-color: #1a1a2e;
+    border: none;
+    padding: var(--spacing-xl) 0;
+}
+
+/* Gradient overlays on edges (fade effect) */
+.clientes__carousel::before,
+.clientes__carousel::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.clientes__carousel::before {
+    left: 0;
+    background: linear-gradient(to right, #1a1a2e, transparent);
+}
+
+.clientes__carousel::after {
+    right: 0;
+    background: linear-gradient(to left, #1a1a2e, transparent);
+}
+
+/* Carousel Track (moving container) */
+.clientes__track {
+    display: flex;
+    width: max-content;
+    gap: var(--spacing-sm);
+    animation: scroll-infinite 80s linear infinite;
+    will-change: transform;
+}
+
+/* Pause animation on hover */
+.clientes__carousel:hover .clientes__track {
+    animation-play-state: paused;
+}
+
+/* Infinite scroll animation */
+@keyframes scroll-infinite {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ========================================
+   CLIENT ITEM (Name + Tooltip)
+   ======================================== */
+
+.clientes__item {
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md) var(--spacing-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    z-index: 3;
+}
+
+.clientes__item:hover,
+.clientes__item.active {
+    z-index: 800;
+}
+
+/* Client Name */
+.clientes__name {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+    transition: all var(--transition-base);
+}
+
+.clientes__item:hover .clientes__name {
+    color: var(--color-primary);
+}
+
+/* ========================================
+   TOOLTIP (Logo + Link)
+   ======================================== */
+
+.clientes__tooltip {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg);
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    z-index: 100;
+    min-width: 160px;
+    pointer-events: none;
+}
+
+/* Arrow pointing up */
+.clientes__tooltip::after {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+    border-bottom-color: var(--color-surface);
+}
+
+/* Show tooltip on hover */
+.clientes__item:hover .clientes__tooltip,
+.clientes__item.active .clientes__tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(8px);
+    pointer-events: auto;
+}
+
+/* Tooltip Logo - Grayscale with visible outline */
+.clientes__tooltip-logo {
+    max-width: 120px;
+    max-height: 60px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%) contrast(1.5) drop-shadow(0 0 3px rgba(0,0,0,1));
+    transition: filter var(--transition-base);
+}
+
+.clientes__item:hover .clientes__tooltip-logo,
+.clientes__item.active .clientes__tooltip-logo {
+    filter: grayscale(100%) contrast(1.5) drop-shadow(0 0 3px rgba(0,0,0,1));
+}
+
+/* Tooltip Link Button */
+.clientes__tooltip-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--color-primary);
+    color: #fff;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+}
+
+.clientes__tooltip-link:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-1px);
+}
+
+.clientes__tooltip-link i {
+    font-size: var(--font-size-xs);
+}
+
+/* ========================================
+   MOBILE OVERLAY (outside track)
+   ======================================== */
+
+.clientes__mobile-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.clientes__mobile-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.clientes__mobile-tooltip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-xl);
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    min-width: 200px;
+    max-width: 90vw;
+    transform: scale(0.9);
+    transition: transform var(--transition-fast);
+}
+
+.clientes__mobile-overlay.active .clientes__mobile-tooltip {
+    transform: scale(1);
+}
+
+.clientes__mobile-logo {
+    max-width: 140px;
+    max-height: 70px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%) contrast(1.5) drop-shadow(0 0 3px rgba(0,0,0,1));
+}
+
+.clientes__mobile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    background-color: var(--color-primary);
+    color: #fff;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    transition: all var(--transition-fast);
+}
+
+.clientes__mobile-link:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Hide inline tooltip on mobile/tablet */
+@media screen and (max-width: 1024px) {
+    .clientes__tooltip {
+        display: none !important;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+
+@media screen and (max-width: 1024px) {
+    .clientes__title {
+        font-size: var(--font-size-xl);
+    }
+
+    .clientes__subtitle {
+        font-size: var(--font-size-5xl);
+    }
+
+    .clientes__track {
+        gap: var(--spacing-sm);
+        animation-duration: 65s;
+    }
+
+    .clientes__name {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .clientes {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .clientes__title {
+        font-size: var(--font-size-lg);
+    }
+
+    .clientes__subtitle {
+        font-size: var(--font-size-4xl);
+        white-space: normal;
+    }
+
+    .clientes__carousel {
+        padding: var(--spacing-2xl) 0;
+    }
+
+    .clientes__carousel::before,
+    .clientes__carousel::after {
+        width: 100px;
+    }
+
+    .clientes__track {
+        gap: var(--spacing-sm);
+        animation-duration: 50s;
+    }
+
+    .clientes__item {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .clientes__name {
+        font-size: var(--font-size-base);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .clientes__title {
+        font-size: var(--font-size-base);
+    }
+
+    .clientes__subtitle {
+        font-size: var(--font-size-3xl);
+    }
+
+    .clientes__track {
+        gap: var(--spacing-sm);
+        animation-duration: 40s;
+    }
+
+    .clientes__name {
+        font-size: var(--font-size-sm);
+    }
+
+    .clientes__mobile-tooltip {
+        min-width: 180px;
+        padding: var(--spacing-lg);
+    }
+
+    .clientes__mobile-logo {
+        max-width: 120px;
+        max-height: 60px;
+    }
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATION
+   ======================================== */
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    .clientes__track {
+        animation: none;
+    }
+
+    .clientes__item,
+    .clientes__name,
+    .clientes__tooltip {
+        transition: none;
+    }
+}

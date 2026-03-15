@@ -1,0 +1,448 @@
+/* ========================================
+   SERVICES SECTION CSS - pibiCo
+   ======================================== */
+
+.servicios {
+    background-color: var(--color-background);
+    padding: var(--spacing-4xl) 0;
+}
+
+.servicios__container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+/* Section Header */
+.servicios__header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.servicios__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+
+}
+
+.servicios__subtitle {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-6xl);
+    font-weight: var(--font-weight-semibold);
+    color: #000;
+    max-width: 1000px;
+    margin: 0 auto;
+    word-spacing:-0.2ch ;
+    line-height: 1.3;
+}
+
+/* Services Grid */
+.servicios__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--spacing-2xl);
+    margin-top: var(--spacing-xl);
+}
+
+/* Individual Service Card */
+.servicio {
+    position: relative;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.servicio:hover {
+    box-shadow: var(--shadow-xl);
+    /*transform: translateY(-4px);*/
+}
+
+/* ========================================
+   THREE.JS CONTAINER (Centro)
+   ======================================== */
+
+.servicios__threejs-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: transparent;
+    border-radius: var(--radius-xl);
+    padding: 8px;
+    min-height: 500px;
+}
+
+
+
+#bulb-canvas {
+    width: 100%;
+    height: 600px;
+    min-height: 500px;
+}
+
+#bulb-canvas canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: var(--radius-lg);
+}
+
+/* Canvas de Three.js (cuando lo implementes) */
+#servicios-threejs canvas {
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: var(--radius-lg);
+}
+
+/* Decorative Element centrado debajo del Three.js */
+.servicio__decoration--centered {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    opacity: 1;
+    margin-top: var(--spacing-md);
+    text-align: center;
+}
+
+.servicio__decoration--centered .servicio__decoration-text {
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    font-size: var(--font-size-2xl);
+    color: var(--color-primary);
+}
+
+/* Service Header */
+.servicio__header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.servicio__number {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-6xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    opacity: 0.2;
+    line-height: 1;
+}
+
+.servicio__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0;
+}
+
+/* Service List */
+.servicio__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+
+
+.servicio__item-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xs);
+}
+
+.servicio__icon {
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    flex-shrink: 0;
+    width: 1.5rem;
+    text-align: center;
+}
+
+.servicio__item-title {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.servicio__item-description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    line-height: 1.35;
+    margin: 0;
+    padding-left: calc(1.5rem + var(--spacing-md));
+}
+
+/* Decorative Element */
+.servicio__decoration {
+    position: absolute;
+    bottom: var(--spacing-xl);
+    right: var(--spacing-xl);
+    
+}
+
+.servicio__decoration-text {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    font-style: italic;
+   
+}
+
+/* First Service (Asesoría) - Accent Color */
+.servicio:first-child .servicio__number {
+    color: var(--color-primary);
+}
+
+.servicio:first-child .servicio__icon {
+    color: var(--color-primary);
+}
+
+/* Second Service (Tecnología) - Accent Color */
+.servicio:nth-child(3) .servicio__number {
+    color: var(--color-accent);
+}
+
+.servicio:nth-child(3) .servicio__icon {
+    color: var(--color-accent);
+}
+
+.servicio:nth-child(3) .servicio__header {
+    border-bottom-color: rgba(143, 20, 2, 0.2);
+}
+
+
+/* Animations */
+[data-animate] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+[data-animate].animate-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+
+@media screen and (max-width: 1024px) {
+    .servicios__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    /* En tablet, el Three.js va después de la primera card */
+    .servicios__threejs-container {
+        order: 2;
+        min-height: 350px;
+    }
+
+    #bulb-canvas {
+        height: 400px;
+        min-height: 350px;
+    }
+
+    .servicio:first-child {
+        order: 1;
+    }
+
+    .servicio:nth-child(3) {
+        order: 3;
+    }
+
+    .servicio {
+        padding: var(--spacing-xl);
+    }
+
+    .servicio__number {
+        font-size: var(--font-size-5xl);
+    }
+
+    .servicio__title {
+        font-size: var(--font-size-xl);
+    }
+
+    .servicios__title {
+        font-size: var(--font-size-xl);
+    }
+
+    .servicios__subtitle {
+        font-size: var(--font-size-5xl);
+        max-width: 800px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .servicios {
+        padding: var(--spacing-3xl) 0;
+    }
+
+    .servicios__header {
+        margin-bottom: var(--spacing-xl);
+    }
+
+    .servicios__title {
+        font-size: var(--font-size-lg);
+    }
+
+    .servicios__subtitle {
+        font-size: var(--font-size-4xl);
+    }
+
+    .servicios__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+        margin-top: var(--spacing-lg);
+    }
+
+    /* En móvil, ordenamos: Card 1 → Card 2 → Three.js */
+    .servicio:first-child {
+        order: 1;
+    }
+
+    .servicio:nth-child(3) {
+        order: 2;
+    }
+
+    .servicios__threejs-container {
+        order: 3;
+        min-height: 280px;
+        padding: 8px;
+    }
+
+    #bulb-canvas {
+        height: 320px;
+        min-height: 280px;
+    }
+
+    .servicio {
+        padding: var(--spacing-xl);
+    }
+
+    .servicio__header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+        padding-bottom: var(--spacing-sm);
+    }
+
+    .servicio__number {
+        font-size: var(--font-size-4xl);
+    }
+
+    .servicio__title {
+        font-size: var(--font-size-xl);
+    }
+
+    .servicio__list {
+        gap: var(--spacing-sm);
+    }
+
+    .servicio__item {
+        padding: var(--spacing-sm);
+    }
+
+    .servicio__item-header {
+        gap: var(--spacing-sm);
+    }
+
+    .servicio__icon {
+        font-size: var(--font-size-lg);
+    }
+
+    .servicio__item-title {
+        font-size: var(--font-size-base);
+    }
+
+    .servicio__item-description {
+        font-size: var(--font-size-xs);
+        padding-left: calc(1.5rem + var(--spacing-sm));
+    }
+
+    .servicio__decoration {
+        display: none;
+    }
+
+    .servicio__decoration--centered {
+        display: block;
+        margin-top: var(--spacing-sm);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .servicio {
+        padding: var(--spacing-lg);
+    }
+
+    .servicio__number {
+        font-size: var(--font-size-3xl);
+    }
+
+    .servicio__title {
+        font-size: var(--font-size-sm);
+    }
+    .servicios__title {
+        font-size: var(--font-size-base);
+    }
+
+    .servicios__subtitle {
+        font-size: var(--font-size-3xl);
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .servicio__decoration--centered {
+        margin-top: 50px;
+    }
+
+    .servicio__title {
+        font-size: var(--font-size-xs);
+    }
+
+    .servicios__title {
+        font-size: var(--font-size-sm);
+    }
+
+    .servicios__subtitle {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* ========================================
+   DARK MODE
+   ======================================== */
+
+[data-theme="dark"] .servicios {
+    background-color: var(--color-background);
+}
+
+[data-theme="dark"] .servicios__subtitle {
+    color: var(--color-text-light);
+}
+
+[data-theme="dark"] .servicio {
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-lg);
+}
+

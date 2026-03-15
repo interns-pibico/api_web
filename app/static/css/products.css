@@ -1,0 +1,748 @@
+/* ========================================
+   PRODUCTOS SECTION CSS - pibiCo
+   ======================================== */
+
+.productos {
+    background-color: var(--color-surface);
+    padding: var(--spacing-4xl) 0;
+}
+
+.productos__container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+/* Section Header - Mismo estilo que servicios */
+.productos__header {
+    text-align: center;
+    margin-bottom: var(--spacing-4xl);
+}
+
+.productos__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.productos__subtitle {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-6xl);
+    font-weight: var(--font-weight-semibold);
+    color: #000;
+    max-width: auto;
+    margin: 0 auto;
+}
+
+/* ========================================
+   PRODUCTOS GRID (Card + Three.js)
+   ======================================== */
+
+.productos__grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: var(--spacing-2xl);
+    align-items: stretch;
+    min-height: 600px;
+}
+
+/* ========================================
+   THREE.JS CONTAINER (Lado derecho)
+   ======================================== */
+
+.productos__threejs-container {
+    position: sticky;
+    top: calc(var(--spacing-4xl) + 80px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-lg);
+    min-height: 600px;
+    height: 100%;
+}
+
+
+/* Canvas de Three.js */
+#productos-threejs canvas {
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: var(--radius-lg);
+}
+
+/* ========================================
+   PRODUCTO CARD - Estilo centrado
+   ======================================== */
+
+.producto-card {
+    position: relative;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl) var(--spacing-2xl);
+    box-shadow: var(--shadow-lg);
+    transition: all var(--transition-base);
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    height: 100%;
+}
+
+.producto-card:hover {
+    box-shadow: var(--shadow-xl);
+}
+
+/* Icono superior */
+.producto-card__icon {
+    font-size: 3rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.producto-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.producto-card__tagline {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-lg);
+    color: var(--color-primary);
+    margin: 0;
+}
+
+/* Imagen */
+.producto-card__image {
+    display: block;
+    width: 100%;
+    margin: var(--spacing-lg) 0;
+}
+
+.producto-card__img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+    border-radius: var(--radius-lg);
+}
+
+.producto-card__description {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.producto-card__highlight {
+    font-size: var(--font-size-base);
+    color: var(--color-primary);
+    font-style: italic;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.producto-card__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-xl);
+    background-color: transparent;
+    color: var(--color-primary);
+    border: none;
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    margin-top: var(--spacing-sm);
+}
+
+.producto-card__btn:hover {
+    color: var(--color-primary-dark);
+}
+
+.producto-card__btn i {
+    transition: transform var(--transition-fast);
+}
+
+.producto-card__btn:hover i {
+    transform: translateX(4px);
+}
+
+.producto-card__img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+}
+
+/*.producto-card:hover .producto-card__img {
+    transform: scale(1.05);
+}*/
+/* ========================================
+   PRODUCTO MODAL
+   ======================================== */
+
+.producto-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-modal);
+    display: none;
+}
+
+.producto-modal.active {
+    display: block;
+}
+
+.producto-modal__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+.producto-modal__container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 100%;
+    background-color: #06090e;
+    box-shadow: var(--shadow-xl);
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-out;
+}
+
+.producto-modal.active .producto-modal__container {
+    transform: translateX(0);
+}
+
+.producto-modal__close {
+    position: absolute;
+    top: var(--spacing-lg);
+    right: var(--spacing-lg);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: var(--radius-full);
+    color: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    z-index: 10;
+}
+
+.producto-modal__close:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+/* Modal Header - Fondo azul oscuro */
+.producto-modal__header {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: var(--spacing-md) var(--spacing-lg);
+    text-align: left;
+}
+
+.producto-modal__badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--spacing-md);
+}
+
+.producto-modal__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-5xl);
+    font-weight: var(--font-weight-bold);
+    color: white;
+    margin-bottom: var(--spacing-sm);
+}
+
+.producto-modal__tagline {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-lg);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Modal Content */
+.producto-modal__content {
+    padding: var(--spacing-lg) var(--spacing-lg);
+    background-color: #06090e;
+    color: var(--color-primary);
+}
+
+/* Hero Image */
+.producto-modal__hero {
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.producto-modal__hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Sections */
+.producto-modal__section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.producto-modal__section-title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 2px solid var(--color-primary);
+    display: inline-block;
+}
+
+.producto-modal__text {
+    font-size: var(--font-size-base);
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+}
+
+.producto-modal__text strong {
+    color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* Features List */
+.producto-modal__features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xl);
+}
+
+.producto-modal__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.producto-modal__feature i {
+    color: var(--color-primary);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.producto-modal__image-feature {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--spacing-md);
+}
+
+.producto-modal__feature-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+}
+
+/* Tags (Sectores) */
+.producto-modal__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.producto-modal__tag {
+    padding: var(--spacing-xs) var(--spacing-md);
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    color: white;
+    transition: all var(--transition-fast);
+}
+
+.producto-modal__tag:hover {
+    opacity: 0.9;
+}
+
+/* Validation Items */
+.producto-modal__validation {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.validation-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+    border-left: 3px solid var(--color-primary);
+}
+
+.validation-item__icon {
+    color: var(--color-primary);
+    font-size: var(--font-size-lg);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.validation-item__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.validation-item__title {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.validation-item__description {
+    font-size: var(--font-size-xs);
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+/* Clients Scroll */
+.producto-modal__clients {
+    overflow: hidden;
+    position: relative;
+    padding: var(--spacing-lg) 0;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+}
+
+.producto-modal__clients-scroll {
+    display: flex;
+    width: max-content;
+    gap: var(--spacing-sm);
+    animation: scroll 30s linear infinite;
+    white-space: nowrap;
+    padding: 0 var(--spacing-lg);
+}
+
+.client-name {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary);
+    padding: 0 var(--spacing-md);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Actions */
+.producto-modal__actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: stretch;
+    padding-top: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.producto-modal__actions .btn {
+    flex: 1;
+    padding: var(--spacing-md) var(--spacing-xl);
+    font-size: var(--font-size-sm);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    transition: all var(--transition-fast);
+}
+
+.producto-modal__actions .btn--primary {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+}
+
+.producto-modal__actions .btn--primary:hover {
+    opacity: 0.9;
+}
+
+.producto-modal__actions .btn--outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+}
+
+.producto-modal__actions .btn--outline:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.producto-modal__close-trigger {
+    cursor: pointer;
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+
+@media screen and (max-width: 1024px) {
+    .productos__title {
+        font-size: var(--font-size-base);
+    }
+
+    .productos__subtitle {
+        font-size: var(--font-size-5xl);
+        max-width: 800px;
+    }
+
+    .productos__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+        min-height: auto;
+    }
+
+    .productos__threejs-container {
+        position: relative;
+        top: 0;
+        min-height: 350px;
+        height: 350px;
+        order: 2;
+    }
+
+    .producto-card {
+        order: 1;
+        height: auto;
+    }
+
+    .producto-card__title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .producto-modal__container {
+        width: 80%;
+    }
+
+    .producto-modal__header {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .producto-modal__content {
+        padding: var(--spacing-md) var(--spacing-md);
+    }
+
+    .producto-modal__validation {
+        grid-template-columns: 1fr;
+    }
+
+    .producto-modal__features {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .productos {
+        padding: var(--spacing-3xl) 0;
+    }
+
+    .productos__header {
+        margin-bottom: var(--spacing-2xl);
+    }
+
+    .productos__title {
+        font-size: var(--font-size-sm);
+    }
+
+    .productos__subtitle {
+        font-size: var(--font-size-4xl);
+    }
+    .productos__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+    
+    /* Three.js al final en mobile */
+    .productos__threejs-container {
+        order: 2;
+        min-height: 280px;
+        height: 280px;
+        padding: var(--spacing-sm);
+    }
+    
+    .productos__threejs-placeholder {
+        min-height: 250px;
+        padding: var(--spacing-2xl);
+    }
+    
+    .productos__threejs-placeholder i {
+        font-size: 3rem;
+    }
+    
+    .productos__threejs-placeholder p {
+        font-size: var(--font-size-base);
+    }
+    
+    .producto-card {
+        order: 1;
+        padding: var(--spacing-xl);
+    }
+
+    .producto-card__icon {
+        font-size: 2.5rem;
+    }
+
+    .producto-card__title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .producto-card__tagline {
+        font-size: var(--font-size-base);
+    }
+
+    .producto-card__description {
+        font-size: var(--font-size-base);
+    }
+
+    .producto-card__highlight {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* Modal Mobile */
+    .producto-modal__container {
+        width: 100%;
+    }
+
+    .producto-modal__header {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .producto-modal__content {
+        padding: var(--spacing-md);
+    }
+
+    .producto-modal__section {
+        margin-bottom: var(--spacing-md);
+    }
+
+    .producto-modal__title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .producto-modal__tagline {
+        font-size: var(--font-size-base);
+    }
+
+    .producto-modal__validation {
+        gap: var(--spacing-xs);
+    }
+
+    .validation-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-xs);
+    }
+
+    .validation-item__description {
+        margin-left: 0;
+    }
+
+    .producto-modal__actions {
+        flex-direction: column;
+    }
+
+    .producto-modal__actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .productos__title {
+        font-size: var(--font-size-xs);
+    }
+
+    .productos__subtitle {
+        font-size: var(--font-size-3xl);
+    }
+
+    .producto__title {
+        font-size: var(--font-size-lg);
+    }
+
+    .producto-modal__header {
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+
+    .producto-modal__content {
+        padding: var(--spacing-sm);
+    }
+
+    .producto-modal__section {
+        margin-bottom: var(--spacing-sm);
+    }
+}
+
+/* ========================================
+   DARK MODE
+   ======================================== */
+
+[data-theme="dark"] .productos {
+    background-color: var(--color-background);
+}
+
+[data-theme="dark"] .productos__subtitle {
+    color: var(--color-text-light);
+}
+
+[data-theme="dark"] .producto-card {
+    background-color: var(--color-surface);
+}
+

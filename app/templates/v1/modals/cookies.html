@@ -1,0 +1,463 @@
+<!-- Cookies Modal -->
+<div class="modal" id="cookies-modal">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+        <div class="modal__header">
+            <h3 class="modal__title">{{ _('Política de Cookies') }}</h3>
+            <button class="modal__close" aria-label="{{ _('Cerrar modal') }}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="modal__body">
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('¿Qué son las cookies?') }}</h4>
+                <p>
+                    {{ _('Las cookies son pequeños archivos de texto que se almacenan en su dispositivo cuando visita un sitio web. Nos ayudan a mejorar su experiencia de navegación y analizar el uso del sitio.') }}
+                </p>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Tipos de cookies que utilizamos') }}</h4>
+                
+                <div class="cookie-type">
+                    <div class="cookie-type__header">
+                        <h5 class="cookie-type__title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            {{ _('Cookies necesarias') }}
+                        </h5>
+                        <span class="cookie-type__badge cookie-type__badge--required">{{ _('Obligatorias') }}</span>
+                    </div>
+                    <p class="cookie-type__description">
+                        {{ _('Esenciales para el funcionamiento del sitio web. Permiten funciones básicas como la navegación de páginas y el acceso a áreas seguras. El sitio no puede funcionar correctamente sin estas cookies.') }}
+                    </p>
+                    <ul class="cookie-type__list">
+                        <li><strong>session_id</strong> - {{ _('Identificador de sesión') }}</li>
+                        <li><strong>csrf_token</strong> - {{ _('Protección contra ataques CSRF') }}</li>
+                    </ul>
+                </div>
+                
+                <div class="cookie-type">
+                    <div class="cookie-type__header">
+                        <h5 class="cookie-type__title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            {{ _('Cookies de preferencias') }}
+                        </h5>
+                        <span class="cookie-type__badge">{{ _('Opcional') }}</span>
+                    </div>
+                    <p class="cookie-type__description">
+                        {{ _('Recuerdan sus preferencias de configuración (tema claro/oscuro, idioma) para mejorar su experiencia en visitas futuras.') }}
+                    </p>
+                    <ul class="cookie-type__list">
+                        <li><strong>theme</strong> - {{ _('Preferencia de tema (claro/oscuro)') }}</li>
+                        <li><strong>preferredLanguage</strong> - {{ _('Idioma seleccionado') }}</li>
+                    </ul>
+                </div>
+                
+                <div class="cookie-type">
+                    <div class="cookie-type__header">
+                        <h5 class="cookie-type__title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            {{ _('Cookies analíticas') }}
+                        </h5>
+                        <span class="cookie-type__badge">{{ _('Opcional') }}</span>
+                    </div>
+                    <p class="cookie-type__description">
+                        {{ _('Nos ayudan a entender cómo los visitantes interactúan con el sitio web, recopilando información de forma anónima sobre páginas visitadas y tiempo de navegación.') }}
+                    </p>
+                    <ul class="cookie-type__list">
+                        <li><strong>_ga</strong> - {{ _('Google Analytics - Identificador único') }}</li>
+                        <li><strong>_gid</strong> - {{ _('Google Analytics - Sesión de usuario') }}</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Gestión de cookies') }}</h4>
+                <p>
+                    {{ _('Puede configurar o rechazar las cookies en cualquier momento. La retirada del consentimiento no afectará a la licitud del tratamiento basado en el consentimiento previo.') }}
+                </p>
+                <p>
+                    {{ _('También puede configurar su navegador para rechazar cookies. Sin embargo, esto puede afectar a la funcionalidad del sitio.') }}
+                </p>
+            </section>
+            
+            <section class="modal__section">
+                <h4 class="modal__section-title">{{ _('Más información') }}</h4>
+                <p>
+                    {{ _('Para más información sobre cómo utilizamos las cookies y sus derechos, consulte nuestra') }} 
+                    <a href="#" data-modal="privacy">{{ _('Política de Privacidad') }}</a>.
+                </p>
+            </section>
+        </div>
+        
+        <div class="modal__footer">
+            <button class="btn btn--outline modal__close">{{ _('Cerrar') }}</button>
+            <button class="btn btn--primary" id="accept-cookies">{{ _('Aceptar todas') }}</button>
+        </div>
+    </div>
+</div>
+
+<!-- Cookie Consent Banner -->
+<div class="cookie-banner" id="cookie-banner">
+    <div class="cookie-banner__container container">
+        <div class="cookie-banner__content">
+            <div class="cookie-banner__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"></path>
+                    <path d="M8.5 8.5v.01"></path>
+                    <path d="M16 15.5v.01"></path>
+                    <path d="M12 12v.01"></path>
+                    <path d="M11 17v.01"></path>
+                    <path d="M7 14v.01"></path>
+                </svg>
+            </div>
+            <div class="cookie-banner__text">
+                <h4 class="cookie-banner__title">{{ _('Utilizamos cookies') }}</h4>
+                <p class="cookie-banner__description">
+                    {{ _('Usamos cookies para mejorar tu experiencia. Puedes seleccionar qué cookies aceptar.') }}
+                </p>
+            </div>
+        </div>
+        
+        <div class="cookie-banner__actions">
+            <button class="btn btn--ghost btn--sm" id="manage-cookies">{{ _('Gestionar cookies') }}</button>
+            <button class="btn btn--outline btn--sm" id="reject-cookies">{{ _('Rechazar') }}</button>
+            <button class="btn btn--primary btn--sm" id="accept-all-cookies">{{ _('Aceptar todo') }}</button>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Cookie Types Styles */
+.cookie-type {
+    background-color: var(--color-background);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-lg);
+    border: 1px solid var(--color-border);
+}
+
+.cookie-type:last-child {
+    margin-bottom: 0;
+}
+
+.cookie-type__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-md);
+}
+
+.cookie-type__title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.cookie-type__title svg {
+    color: var(--color-primary);
+}
+
+.cookie-type__badge {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-light);
+}
+
+.cookie-type__badge--required {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-color: var(--color-primary);
+}
+
+.cookie-type__description {
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-md);
+}
+
+.cookie-type__list {
+    list-style: none;
+    margin-left: 0;
+}
+
+.cookie-type__list li {
+    padding: var(--spacing-xs) 0;
+    color: var(--color-text-light);
+    font-size: var(--font-size-sm);
+}
+
+.cookie-type__list strong {
+    color: var(--color-text);
+    font-family: monospace;
+}
+
+/* Cookie Banner */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    box-shadow: var(--shadow-xl);
+    padding: var(--spacing-lg);
+    z-index: var(--z-fixed);
+    transform: translateY(100%);
+    transition: transform var(--transition-slow);
+}
+
+.cookie-banner.show {
+    transform: translateY(0);
+}
+
+.cookie-banner__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-xl);
+}
+
+.cookie-banner__content {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    flex: 1;
+}
+
+.cookie-banner__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.cookie-banner__text {
+    flex: 1;
+}
+
+.cookie-banner__title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-xs) 0;
+}
+
+.cookie-banner__description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    margin: 0;
+}
+
+.cookie-banner__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-shrink: 0;
+}
+
+@media screen and (max-width: 1024px) {
+    .cookie-banner__container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .cookie-banner__actions {
+        justify-content: stretch;
+    }
+    
+    .cookie-banner__actions .btn {
+        flex: 1;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cookie-banner {
+        padding: var(--spacing-md);
+    }
+    
+    .cookie-banner__content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+    
+    .cookie-banner__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .cookie-banner__icon {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    
+    .cookie-banner__icon svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+</style>
+
+<script>
+// Cookie Consent Management
+(function() {
+    'use strict';
+    
+    const COOKIE_CONSENT_KEY = 'cookie-consent';
+    const COOKIE_PREFERENCES_KEY = 'cookie-preferences';
+    
+    const CookieConsent = {
+        init() {
+            this.checkConsent();
+            this.bindEvents();
+        },
+        
+        checkConsent() {
+            const consent = this.getConsent();
+            const banner = document.getElementById('cookie-banner');
+            
+            if (!consent && banner) {
+                // Show banner after 1 second
+                setTimeout(() => {
+                    banner.classList.add('show');
+                }, 1000);
+            }
+        },
+        
+        bindEvents() {
+            const acceptAllBtn = document.getElementById('accept-all-cookies');
+            const acceptBtn = document.getElementById('accept-cookies');
+            const rejectBtn = document.getElementById('reject-cookies');
+            const manageBtn = document.getElementById('manage-cookies');
+            
+            if (acceptAllBtn) {
+                acceptAllBtn.addEventListener('click', () => {
+                    this.acceptAll();
+                });
+            }
+            
+            if (acceptBtn) {
+                acceptBtn.addEventListener('click', () => {
+                    this.acceptAll();
+                });
+            }
+            
+            if (rejectBtn) {
+                rejectBtn.addEventListener('click', () => {
+                    this.rejectAll();
+                });
+            }
+            
+            if (manageBtn) {
+                manageBtn.addEventListener('click', () => {
+                    this.openSettings();
+                });
+            }
+        },
+        
+        acceptAll() {
+            const preferences = {
+                necessary: true,
+                preferences: true,
+                analytics: true,
+                timestamp: new Date().toISOString()
+            };
+            
+            this.saveConsent(true);
+            this.savePreferences(preferences);
+            this.hideBanner();
+            this.initializeAnalytics();
+        },
+        
+        rejectAll() {
+            const preferences = {
+                necessary: true,
+                preferences: false,
+                analytics: false,
+                timestamp: new Date().toISOString()
+            };
+            
+            this.saveConsent(true);
+            this.savePreferences(preferences);
+            this.hideBanner();
+        },
+        
+        openSettings() {
+            this.hideBanner();
+            // Open cookies modal
+            const modal = document.getElementById('cookies-modal');
+            if (modal) {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        },
+        
+        hideBanner() {
+            const banner = document.getElementById('cookie-banner');
+            if (banner) {
+                banner.classList.remove('show');
+            }
+        },
+        
+        saveConsent(value) {
+            localStorage.setItem(COOKIE_CONSENT_KEY, value);
+        },
+        
+        getConsent() {
+            return localStorage.getItem(COOKIE_CONSENT_KEY);
+        },
+        
+        savePreferences(preferences) {
+            localStorage.setItem(COOKIE_PREFERENCES_KEY, JSON.stringify(preferences));
+        },
+        
+        getPreferences() {
+            const prefs = localStorage.getItem(COOKIE_PREFERENCES_KEY);
+            return prefs ? JSON.parse(prefs) : null;
+        },
+        
+        initializeAnalytics() {
+            const preferences = this.getPreferences();
+            if (preferences && preferences.analytics) {
+                // Initialize Google Analytics or other analytics here
+                console.log('Analytics initialized');
+            }
+        }
+    };
+    
+    // Initialize on DOM ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => {
+            CookieConsent.init();
+        });
+    } else {
+        CookieConsent.init();
+    }
+})();
+</script>

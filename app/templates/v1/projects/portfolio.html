@@ -1,0 +1,45 @@
+<!-- Proyectos Section -->
+<section class="proyectos section" id="proyectos">
+    <div class="proyectos__container container">
+        <!-- Section Header -->
+        <div class="proyectos__header">
+            <h2 class="proyectos__title">{{ _('PROYECTOS') }}</h2>
+            <p class="proyectos__subtitle">{{ _('Casos de éxito') }}</p>
+        </div>
+
+        <!-- Carousel -->
+        <div class="proyectos__carousel">
+            <button class="proyectos__arrow proyectos__arrow--left" aria-label="{{ _('Anterior') }}">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="proyectos__viewport">
+                <div class="proyectos__track" id="proyectos-track">
+                    {% for project in projects %}
+                    <div class="proyectos__card" data-slug="{{ project.slug }}" data-animate>
+                        <div class="proyectos__card-img">
+                            {% if project.image_url %}
+                            <img src="{{ url_for('static', path=project.image_url) }}" alt="{{ project.title }}">
+                            {% else %}
+                            <div class="proyectos__card-placeholder">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                            {% endif %}
+                        </div>
+                        <div class="proyectos__card-body">
+                            <h4 class="proyectos__card-title">{{ project.title }}</h4>
+                            <span class="proyectos__card-sector">{{ project.sector or '' }}</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <button class="proyectos__arrow proyectos__arrow--right" aria-label="{{ _('Siguiente') }}">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+<!-- Modal de proyecto -->
+{% include 'v1/projects/project_detail.html' %}

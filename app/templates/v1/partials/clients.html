@@ -1,0 +1,405 @@
+<!-- Clientes Section -->
+<section class="clientes section" id="clientes">
+    <div class="clientes__container container">
+        <!-- Logos Carousel (Infinite Scroll) -->
+        <div class="clientes__carousel">
+            <!-- Section Header (fixed inside carousel) -->
+            <div class="clientes__header">
+                <h2 class="clientes__title">{{ _('CONFIAN EN NOSOTROS') }}</h2>
+                <p class="clientes__subtitle">{{ _('Colaboramos con empresas') }}</p>
+            </div>
+            <div class="clientes__track" id="clientes-track">
+                <!-- First set of clients -->
+                <div class="clientes__item" data-url="https://i-lanza.com/">
+                    <span class="clientes__name">I-LANZA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/i-lanza.png') }}" alt="i-lanza">
+                        <a class="clientes__tooltip-link" href="https://i-lanza.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://aincosl.com/">
+                    <span class="clientes__name">AINCO</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ainco.png') }}" alt="Ainco">
+                        <a class="clientes__tooltip-link" href="https://aincosl.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://tresca.es/">
+                    <span class="clientes__name">TRESCA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/tresca.webp') }}" alt="Tresca">
+                        <a class="clientes__tooltip-link" href="https://tresca.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.salvamentomaritimo.es/">
+                    <span class="clientes__name">SASEMAR</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/sasemar.png') }}" alt="SASEMAR">
+                        <a class="clientes__tooltip-link" href="https://www.salvamentomaritimo.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.mtu.ie/">
+                    <span class="clientes__name">MTU</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/mtu.png') }}" alt="MTU">
+                        <a class="clientes__tooltip-link" href="https://www.mtu.ie/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.enautica.pt/">
+                    <span class="clientes__name">ENIDH</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/enidh.png') }}" alt="ENIDH">
+                        <a class="clientes__tooltip-link" href="https://www.enautica.pt/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://koinsys.com/">
+                    <span class="clientes__name">KOINSYS</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/koinsys.png') }}" alt="Koinsys">
+                        <a class="clientes__tooltip-link" href="https://koinsys.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.ceei.es/">
+                    <span class="clientes__name">CEEI</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ceei.png') }}" alt="CEEI">
+                        <a class="clientes__tooltip-link" href="https://www.ceei.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://leolia.espib.co/">
+                    <span class="clientes__name">LEOLIA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/leolia.jpg') }}" alt="Leolia">
+                        <a class="clientes__tooltip-link" href="https://leolia.espib.co/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://origencadcam.es/">
+                    <span class="clientes__name">ORIGEN</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/origen.jpg') }}" alt="Origen">
+                        <a class="clientes__tooltip-link" href="https://origencadcam.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.grupotsk.com/lineas-de-negocio/handling-mineria/">
+                    <span class="clientes__name">PHB</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/phb.jpg') }}" alt="PHB">
+                        <a class="clientes__tooltip-link" href="https://www.grupotsk.com/lineas-de-negocio/handling-mineria/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">CEASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ceasa.png') }}" alt="CEASA">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.maderascamacho.es/">
+                    <span class="clientes__name">MADERAS CAMACHO</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/maderas-camacho.png') }}" alt="Maderas Camacho">
+                        <a class="clientes__tooltip-link" href="https://www.maderascamacho.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">KRL</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/krl.png') }}" alt="KRL">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.ieespain.com/">
+                    <span class="clientes__name">IEEE</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/iee.png') }}" alt="IEEE">
+                        <a class="clientes__tooltip-link" href="https://www.ieespain.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://tamingenieria.com/">
+                    <span class="clientes__name">TAM</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/tam.png') }}" alt="TAM">
+                        <a class="clientes__tooltip-link" href="https://tamingenieria.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.imasa.com/">
+                    <span class="clientes__name">IMASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/imasa.png') }}" alt="Imasa">
+                        <a class="clientes__tooltip-link" href="https://www.imasa.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.mefasa.com/">
+                    <span class="clientes__name">MEFASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/mefasa.png') }}" alt="Mefasa">
+                        <a class="clientes__tooltip-link" href="https://www.mefasa.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.svringenieros.es/">
+                    <span class="clientes__name">SVR</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/svr.png') }}" alt="SVR">
+                        <a class="clientes__tooltip-link" href="https://www.svringenieros.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://femetalindustry.com/es/">
+                    <span class="clientes__name">FEMETAL INDUSTRY</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/femetal.jpg') }}" alt="Femetal Industry">
+                        <a class="clientes__tooltip-link" href="https://femetalindustry.com/es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">SMART CITY</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/smartcity.png') }}" alt="Smart City">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.masnorte.es/">
+                    <span class="clientes__name">MÁS NORTE</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/masnorte.jpg') }}" alt="Más Norte">
+                        <a class="clientes__tooltip-link" href="https://www.masnorte.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Duplicate set for infinite scroll effect -->
+                <div class="clientes__item" data-url="https://i-lanza.com/">
+                    <span class="clientes__name">I-LANZA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/i-lanza.png') }}" alt="i-lanza">
+                        <a class="clientes__tooltip-link" href="https://i-lanza.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://aincosl.com/">
+                    <span class="clientes__name">AINCO</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ainco.png') }}" alt="Ainco">
+                        <a class="clientes__tooltip-link" href="https://aincosl.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://tresca.es/">
+                    <span class="clientes__name">TRESCA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/tresca.webp') }}" alt="Tresca">
+                        <a class="clientes__tooltip-link" href="https://tresca.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.salvamentomaritimo.es/">
+                    <span class="clientes__name">SASEMAR</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/sasemar.png') }}" alt="SASEMAR">
+                        <a class="clientes__tooltip-link" href="https://www.salvamentomaritimo.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.mtu.ie/">
+                    <span class="clientes__name">MTU</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/mtu.png') }}" alt="MTU">
+                        <a class="clientes__tooltip-link" href="https://www.mtu.ie/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.enautica.pt/">
+                    <span class="clientes__name">ENIDH</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/enidh.png') }}" alt="ENIDH">
+                        <a class="clientes__tooltip-link" href="https://www.enautica.pt/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://koinsys.com/">
+                    <span class="clientes__name">KOINSYS</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/koinsys.png') }}" alt="Koinsys">
+                        <a class="clientes__tooltip-link" href="https://koinsys.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.ceei.es/">
+                    <span class="clientes__name">CEEI</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ceei.png') }}" alt="CEEI">
+                        <a class="clientes__tooltip-link" href="https://www.ceei.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://leolia.espib.co/">
+                    <span class="clientes__name">LEOLIA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/leolia.jpg') }}" alt="Leolia">
+                        <a class="clientes__tooltip-link" href="https://leolia.espib.co/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://origencadcam.es/">
+                    <span class="clientes__name">ORIGEN</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/origen.jpg') }}" alt="Origen">
+                        <a class="clientes__tooltip-link" href="https://origencadcam.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.grupotsk.com/lineas-de-negocio/handling-mineria/">
+                    <span class="clientes__name">PHB</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/phb.jpg') }}" alt="PHB">
+                        <a class="clientes__tooltip-link" href="https://www.grupotsk.com/lineas-de-negocio/handling-mineria/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">CEASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/ceasa.png') }}" alt="CEASA">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.maderascamacho.es/">
+                    <span class="clientes__name">MADERAS CAMACHO</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/maderas-camacho.png') }}" alt="Maderas Camacho">
+                        <a class="clientes__tooltip-link" href="https://www.maderascamacho.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">KRL</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/krl.png') }}" alt="KRL">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.ieespain.com/">
+                    <span class="clientes__name">IEEE</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/iee.png') }}" alt="IEEE">
+                        <a class="clientes__tooltip-link" href="https://www.ieespain.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://tamingenieria.com/">
+                    <span class="clientes__name">TAM</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/tam.png') }}" alt="TAM">
+                        <a class="clientes__tooltip-link" href="https://tamingenieria.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.imasa.com/">
+                    <span class="clientes__name">IMASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/imasa.png') }}" alt="Imasa">
+                        <a class="clientes__tooltip-link" href="https://www.imasa.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.mefasa.com/">
+                    <span class="clientes__name">MEFASA</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/mefasa.png') }}" alt="Mefasa">
+                        <a class="clientes__tooltip-link" href="https://www.mefasa.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.svringenieros.es/">
+                    <span class="clientes__name">SVR</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/svr.png') }}" alt="SVR">
+                        <a class="clientes__tooltip-link" href="https://www.svringenieros.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://femetalindustry.com/es/">
+                    <span class="clientes__name">FEMETAL INDUSTRY</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/femetal.jpg') }}" alt="Femetal Industry">
+                        <a class="clientes__tooltip-link" href="https://femetalindustry.com/es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+                <div class="clientes__item">
+                    <span class="clientes__name">SMART CITY</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/smartcity.png') }}" alt="Smart City">
+                    </div>
+                </div>
+                <div class="clientes__item" data-url="https://www.masnorte.es/">
+                    <span class="clientes__name">MÁS NORTE</span>
+                    <div class="clientes__tooltip">
+                        <img class="clientes__tooltip-logo" src="{{ url_for('static', path='/img/brands/masnorte.jpg') }}" alt="Más Norte">
+                        <a class="clientes__tooltip-link" href="https://www.masnorte.es/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> {{ _('Visitar web') }}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mobile Tooltip Overlay (outside track for proper positioning) -->
+    <div class="clientes__mobile-overlay" id="clientes-mobile-overlay">
+        <div class="clientes__mobile-tooltip">
+            <img class="clientes__mobile-logo" src="" alt="">
+            <a class="clientes__mobile-link" href="#" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Visitar web
+            </a>
+        </div>
+    </div>
+</section>

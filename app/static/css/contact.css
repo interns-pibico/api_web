@@ -1,0 +1,605 @@
+/* ===========================================
+   Contact Section
+   =========================================== */
+
+.contacto {
+    position: relative;
+    padding: var(--spacing-4xl) 0;
+    background: -webkit-linear-gradient(180deg, #06090e, #4682b4, #8f1402);
+    background: linear-gradient(180deg, #06090e, #4682b4, #8f1402);
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.contacto__container {
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Header (same pattern as servicios/proyectos) --- */
+
+.contacto__header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.contacto__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: var(--spacing-md);
+}
+
+.contacto__subtitle {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-8xl);
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 auto;
+    line-height: 1.1;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+/* --- Body --- */
+
+.contacto__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contacto__text {
+    font-family: var(--font-body);
+    font-size: var(--text-lg);
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-xl);
+}
+
+.contacto__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: 2px solid var(--color-surface);
+    border-radius: var(--radius-md);
+    background-color: transparent;
+    color: var(--color-surface);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-base);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    margin-bottom: var(--spacing-xl);
+    text-decoration: none;
+}
+
+.contacto__btn:hover {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+}
+
+.contacto__btn i {
+    transition: transform var(--transition-fast);
+}
+
+.contacto__btn:hover i {
+    transform: translateX(4px);
+}
+
+.contacto__location {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: rgba(255, 255, 255, 0.6);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+    padding: 0;
+    margin: 0 auto;
+}
+
+.contacto__location:hover {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ===========================================
+   Map Modal (centered overlay)
+   =========================================== */
+
+.mapa-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-modal);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.mapa-modal.active {
+    display: flex;
+}
+
+.mapa-modal__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.mapa-modal__container {
+    position: relative;
+    width: 90%;
+    max-width: 720px;
+    height: auto;
+    background-color: #06090e;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    overflow: hidden;
+    transform: scale(0.9);
+    opacity: 0;
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+    z-index: 1;
+}
+
+.mapa-modal.active .mapa-modal__container {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.mapa-modal__close {
+    position: absolute;
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: var(--radius-full);
+    color: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    z-index: 10;
+}
+
+.mapa-modal__close:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+.mapa-modal__header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    color: #ffffff;
+    font-family: var(--font-subheading);
+    font-size: var(--text-base);
+    font-weight: 600;
+}
+
+.mapa-modal__body {
+    width: 100%;
+    height: 400px;
+}
+
+.mapa-modal__body iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ===========================================
+   Contact Modal (slide-in from left)
+   =========================================== */
+
+.contacto-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--z-modal);
+    display: none;
+}
+
+.contacto-modal.active {
+    display: block;
+}
+
+.contacto-modal__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+.contacto-modal__container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50%;
+    max-width: 640px;
+    height: 100%;
+    background-color: #06090e;
+    box-shadow: var(--shadow-xl);
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-out;
+}
+
+.contacto-modal.active .contacto-modal__container {
+    transform: translateX(0);
+}
+
+/* Close Button */
+.contacto-modal__close {
+    position: absolute;
+    top: var(--spacing-lg);
+    right: var(--spacing-lg);
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: var(--radius-full);
+    color: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    z-index: 10;
+}
+
+.contacto-modal__close:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+/* Modal Header */
+.contacto-modal__header {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: var(--spacing-xl) var(--spacing-xl) var(--spacing-lg);
+}
+
+.contacto-modal__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: white;
+    margin-bottom: var(--spacing-sm);
+}
+
+.contacto-modal__desc {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-sm);
+}
+
+.contacto-modal__email-hint {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.contacto-modal__email-hint a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contacto-modal__email-hint a:hover {
+    opacity: 0.8;
+}
+
+/* Modal Content / Form */
+.contacto-modal__content {
+    padding: var(--spacing-xl);
+}
+
+.contacto-modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.contacto-modal__form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+}
+
+.contacto-modal__label {
+    display: block;
+    font-family: var(--font-subheading);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 6px;
+}
+
+.contacto-modal__input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contacto-modal__input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.contacto-modal__input:focus {
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.contacto-modal__textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Form validation errors */
+.form-group.error .contacto-modal__input {
+    border-color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.08);
+}
+
+.form-group .form-error {
+    display: block;
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    color: #ff6b6b;
+    margin-top: 4px;
+}
+
+/* Submit button */
+.contacto-modal__submit {
+    width: 100%;
+    padding: 14px 32px;
+    border: none;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    color: #06090e;
+    font-family: var(--font-subheading);
+    font-size: var(--text-base);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), opacity var(--transition-fast);
+    margin-top: var(--spacing-sm);
+}
+
+.contacto-modal__submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.contacto-modal__submit:active {
+    transform: translateY(0);
+}
+
+.contacto-modal__submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Success state */
+.contacto-modal__success {
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.contacto-modal__success-icon {
+    font-size: 56px;
+    color: #6eeb83;
+    margin-bottom: var(--spacing-md);
+}
+
+.contacto-modal__success-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: var(--spacing-sm);
+}
+
+.contacto-modal__success-text {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-lg);
+}
+
+.contacto-modal__close-trigger {
+    display: inline-block;
+    padding: 10px 32px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: #ffffff;
+    font-family: var(--font-subheading);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.contacto-modal__close-trigger:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Error message */
+.contacto-modal__error-msg {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 107, 107, 0.15);
+    border: 1px solid rgba(255, 107, 107, 0.3);
+    color: #ff6b6b;
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    margin-top: var(--spacing-sm);
+}
+
+/* ===========================================
+   Responsive — Section
+   =========================================== */
+
+@media screen and (max-width: 1024px) {
+    .contacto__title {
+        font-size: var(--font-size-xl);
+    }
+
+    .contacto__subtitle {
+        font-size: var(--font-size-7xl);
+        letter-spacing: 5px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contacto {
+        padding: var(--spacing-3xl) 0;
+    }
+
+    .contacto__title {
+        font-size: var(--font-size-lg);
+    }
+
+    .contacto__subtitle {
+        font-size: var(--font-size-6xl);
+        letter-spacing: 4px;
+    }
+
+    .contacto__text {
+        font-size: var(--text-base);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .contacto__title {
+        font-size: var(--font-size-base);
+    }
+
+    .contacto__subtitle {
+        font-size: var(--font-size-4xl);
+        letter-spacing: 3px;
+    }
+}
+
+/* ===========================================
+   Responsive — Modal
+   =========================================== */
+
+@media (max-width: 1024px) {
+    .contacto-modal__container {
+        width: 70%;
+    }
+
+    .mapa-modal__body {
+        height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contacto-modal__container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .contacto-modal__form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-modal__header {
+        padding: var(--spacing-lg);
+    }
+
+    .contacto-modal__content {
+        padding: var(--spacing-lg);
+    }
+
+    .mapa-modal__container {
+        width: 95%;
+        border-radius: var(--radius-md);
+    }
+
+    .mapa-modal__body {
+        height: 300px;
+    }
+
+    .mapa-modal__header {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--text-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .contacto-modal__header {
+        padding: var(--spacing-md);
+    }
+
+    .contacto-modal__content {
+        padding: var(--spacing-md);
+    }
+
+    .contacto-modal__title {
+        font-size: var(--text-2xl);
+    }
+
+    .mapa-modal__body {
+        height: 250px;
+    }
+}
+
+/* ===========================================
+   Reduced Motion
+   =========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .contacto__btn,
+    .contacto-modal__submit,
+    .contacto-modal__container,
+    .mapa-modal__container {
+        transition: none;
+    }
+
+    .contacto-modal__submit:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,685 @@
+/* ========================================
+   HEADER & SIDEBAR NAVIGATION CSS - pibiCo
+   Collapsible sidebar menu with icons
+   ======================================== */
+
+/* Header (Top bar with logo) */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: var(--z-sticky);
+    pointer-events: none;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-lg);
+    pointer-events: auto;
+}
+
+/* Logo */
+.header__logo {
+    display: flex;
+    align-items:center;
+    
+    z-index: calc(var(--z-fixed) + 1);
+}
+
+.header__logo-img {
+    height: 2.5rem;
+    width: auto;
+    transition: transform var(--transition-base), filter var(--transition-base);
+    filter: brightness(0) invert(1);
+}
+
+/* Logo en color primario cuando está sobre secciones con fondo claro */
+.header--dark-logo .header__logo-img {
+    filter: invert(42%) sepia(50%) saturate(500%) hue-rotate(166deg) brightness(90%) contrast(90%);
+}
+
+.header__logo:hover .header__logo-img {
+    transform: scale(1.05);
+}
+
+/* ========================================
+   SIDEBAR NAVIGATION (Collapsible)
+   ======================================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 5rem;
+    background-color: var(--color-surface);
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-lg) 0;
+    transition: width var(--transition-slow), border-radius var(--transition-slow);
+    z-index: var(--z-fixed);
+    overflow: hidden;
+    pointer-events:auto;
+    border-radius: 0;
+}
+
+.sidebar.expanded {
+    width: 16rem;
+    border-top-left-radius: var(--radius-lg);
+    border-bottom-left-radius: var(--radius-lg);
+}
+
+/* Sidebar Header */
+.sidebar__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+    opacity: 1;
+    transition: all var(--transition-base);
+    rotate: -90deg;
+}
+
+.sidebar.expanded .sidebar__header {
+    flex-direction: column;
+    rotate: 0deg;
+    gap: var(--spacing-sm);
+}
+
+.sidebar.expanded .sidebar__title {
+    margin-bottom: 0;
+}
+
+/* Toggle icon transition */
+#sidebar-toggle .sidebar__icon {
+    transition: transform var(--transition-base);
+}
+
+.sidebar__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.sidebar__copyright {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-light);
+}
+
+/* Sidebar Menu */
+.sidebar__menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--spacing-xs);
+    padding: 0 var(--spacing-sm);
+}
+
+.sidebar__item {
+    position: relative;
+}
+
+.sidebar__link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    color: var(--color-text);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    position: relative;
+    white-space: nowrap;
+}
+
+.sidebar__link:hover {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+.sidebar__link.active-link {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.sidebar__icon {
+    font-size: var(--font-size-xl);
+    width: 1.5rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* Flag image replacing globe icon in language button */
+.sidebar__lang-flag {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    display: block;
+    border: 1px solid var(--color-border);
+}
+
+.sidebar__text {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all var(--transition-base);
+}
+
+.sidebar.expanded .sidebar__text {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0.1s;
+}
+
+/* Tooltip for collapsed state */
+.sidebar__link::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    right: calc(100% + var(--spacing-sm));
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--color-text);
+    color: var(--color-surface);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.sidebar__link::after {
+    content: '';
+    position: absolute;
+    right: calc(100% + 2px);
+    top: 50%;
+    transform: translateY(-50%);
+    border: 4px solid transparent;
+    border-left-color: var(--color-text);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+}
+
+.sidebar:not(.expanded) .sidebar__link:hover::before,
+.sidebar:not(.expanded) .sidebar__link:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Sidebar Actions (Bottom section) */
+.sidebar__actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm);
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+}
+
+.sidebar__action-item {
+    position: relative;
+}
+
+.sidebar__action-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xl);
+    width: 100%;
+    padding: var(--spacing-lg);
+    background-color: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+}
+
+.sidebar__action-btn:hover {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+/* Centrar iconos/bandera cuando sidebar está colapsado */
+.sidebar:not(.expanded) .sidebar__action-btn {
+    justify-content: center;
+    gap: 0;
+}
+
+.sidebar:not(.expanded) .sidebar__action-btn .sidebar__text {
+    width: 0;
+    overflow: hidden;
+}
+
+.sidebar__action-btn .sidebar__text {
+    font-family: var(--font-subheading);
+    font-size: var(--font-size-sm);
+}
+
+/* Tooltip for action buttons */
+.sidebar__action-btn::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    right: calc(100% + var(--spacing-sm));
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--color-text);
+    color: var(--color-surface);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.sidebar__action-btn::after {
+    content: '';
+    position: absolute;
+    right: calc(100% + 2px);
+    top: 50%;
+    transform: translateY(-50%);
+    border: 4px solid transparent;
+    border-left-color: var(--color-text);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+}
+
+.sidebar:not(.expanded) .sidebar__action-btn:hover::before,
+.sidebar:not(.expanded) .sidebar__action-btn:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Language Dropdown */
+.sidebar__dropdown {
+    position: absolute;
+    bottom: calc(100% + var(--spacing-sm));
+    right: 0;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-sm);
+    min-width: 180px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all var(--transition-base);
+    z-index: var(--z-dropdown);
+}
+
+.sidebar__action-item.active .sidebar__dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.sidebar__dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) var(--spacing-md);
+    color: var(--color-text);
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+    font-size: var(--font-size-sm);
+}
+
+.sidebar__dropdown-item:hover {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+.sidebar__dropdown-item.active {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.sidebar__dropdown-item .flag {
+    font-size: var(--font-size-lg);
+}
+
+/* Dropdown de banderas - sobreescribe estilos de .sidebar__dropdown */
+.sidebar__dropdown.sidebar__dropdown--flags {
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    bottom: auto;
+    right: auto;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    z-index: calc(var(--z-dropdown) + 10);
+    /* transform se aplica por JavaScript */
+}
+
+/* Sobreescribir transform del estado activo (se controla por JS) */
+.sidebar__action-item.active .sidebar__dropdown.sidebar__dropdown--flags {
+    transform: none;
+}
+
+/* Banderas redondas */
+.sidebar__flag {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0 !important;
+    border-radius: 50%;
+    background-color: var(--color-background);
+    overflow: hidden;
+    transition: all var(--transition-fast);
+    text-decoration: none;
+}
+
+.sidebar__flag img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.sidebar__flag:hover {
+    transform: scale(1.15);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar__flag.active {
+    box-shadow: 0 0 0 2px var(--color-surface), 0 0 0 3px var(--color-primary);
+}
+
+/* Orientación del dropdown de banderas (controlado por JS) */
+.sidebar__dropdown.sidebar__dropdown--flags.vertical {
+    flex-direction: column;
+}
+
+.sidebar__dropdown.sidebar__dropdown--flags.horizontal {
+    flex-direction: row;
+}
+
+/* Sidebar Footer */
+.sidebar__footer {
+    display: flex;
+    justify-content: center;
+    padding: var(--spacing-md);
+    border-top: 1px solid var(--color-border);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.sidebar.expanded .sidebar__footer {
+    opacity: 1;
+    transition-delay: 0.2s;
+}
+
+.sidebar__legal-link {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-light);
+    transition: color var(--transition-fast);
+    cursor: pointer;
+}
+
+.sidebar__legal-link:hover {
+    color: var(--color-primary);
+}
+
+/* Scroll to Top Button */
+.scroll-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border: none;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-lg);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all var(--transition-base);
+    z-index: var(--z-fixed);
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-4px);
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .header__container {
+        padding: var(--spacing-md);
+    }
+    
+    .header__logo-img {
+        height: 2rem;
+    }
+    
+    .sidebar {
+        width: 100%;
+        height: 4rem;
+        top: auto;
+        bottom: 0;
+        right: 0;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: var(--spacing-sm) var(--spacing-md);
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+        border-radius: 0;
+
+        transition: height var(--transition-slow), border-radius var(--transition-slow);
+        overflow: hidden;
+    }
+
+    /* Cuando se hace click en la hamburguesa en móvil: */
+    .sidebar.expanded {
+        height: 100vh;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: var(--spacing-2xl);
+        border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+    }
+    /* Mostramos el menú y acciones en vertical cuando está expandido */
+    .sidebar.expanded .sidebar__menu,
+    .sidebar.expanded .sidebar__actions {
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+        border: none;
+    }
+    
+    /* Asegúrate de que los textos sean visibles en el modo expandido de móvil */
+    .sidebar.expanded .sidebar__text {
+        font-size: var(--font-size-sm);
+        opacity: 1;
+    }
+    
+    /*.sidebar.expanded {
+        width: 100%;
+        height: auto;
+    }*/
+    
+    .sidebar__header,
+    .sidebar__footer {
+        display: none;
+    }
+    
+    .sidebar__menu {
+        flex-direction: row;
+        flex: 1;
+        justify-content: space-around;
+        padding: 0;
+        gap: 0;
+    }
+    
+    .sidebar__link {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+        padding: var(--spacing-sm);
+    }
+    
+    .sidebar__icon {
+        font-size: var(--font-size-lg);
+    }
+
+    .sidebar__lang-flag {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+
+    .sidebar__text {
+        font-size: 0.625rem;
+        opacity: 1;
+        transform: translateX(0);
+    }
+    
+    .sidebar__link::before,
+    .sidebar__link::after {
+        display: none;
+    }
+    
+    .sidebar__actions {
+        flex-direction: row;
+        border-top: none;
+        border-left: 1px solid var(--color-border);
+        padding-left: var(--spacing-md);
+        margin-left: var(--spacing-md);
+        margin-top: 0;
+    }
+    
+    .sidebar__action-btn {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+        padding: var(--spacing-sm);
+    }
+    
+    .sidebar__action-btn .sidebar__text {
+        font-size: 0.625rem;
+        opacity: 1;
+        transform: translateX(0);
+    }
+    
+    .sidebar__action-btn::before,
+    .sidebar__action-btn::after {
+        display: none;
+    }
+    
+    .sidebar__dropdown {
+        bottom: calc(100% + var(--spacing-md));
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%) translateY(10px);
+    }
+    
+    .sidebar__action-item.active .sidebar__dropdown {
+        transform: translateX(-50%) translateY(0);
+    }
+    
+    .scroll-top {
+        bottom: 5rem;
+        right: 1rem;
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    /* ===== BARRA MÓVIL SIMPLIFICADA ===== */
+    /* Ocultar todos los items del menú excepto Inicio en móvil colapsado */
+    .sidebar:not(.expanded) .sidebar__item:not(:first-child) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .sidebar__menu {
+        gap: 0;
+    }
+    
+    .sidebar__link {
+        padding: var(--spacing-xs);
+    }
+    
+    .sidebar__icon {
+        font-size: var(--font-size-base);
+    }
+
+    .sidebar__lang-flag {
+        width: 1rem;
+        height: 1rem;
+    }
+
+    .sidebar__text {
+        font-size: 0.5rem;
+    }
+
+    .sidebar__action-btn {
+        padding: var(--spacing-xs);
+    }
+
+    .sidebar__action-btn .sidebar__text {
+        font-size: 0.5rem;
+    }
+}
+
+/* ========================================
+   DARK MODE ADJUSTMENTS
+   ======================================== */
+
+[data-theme="dark"] .sidebar {
+    background-color: var(--color-surface);
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .sidebar__link:hover {
+    background-color: var(--color-background);
+}
+
+[data-theme="dark"] .sidebar__action-btn:hover {
+    background-color: var(--color-background);
+}
+
+[data-theme="dark"] .sidebar__dropdown {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}

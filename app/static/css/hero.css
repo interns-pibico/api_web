@@ -1,0 +1,216 @@
+/* ========================================
+   HERO SECTION CSS - pibiCo
+   ======================================== */
+
+.hero {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background: var(--color-gradient-1);
+    padding: var(--spacing-4xl);
+    overflow: hidden;
+}
+
+/* Three.js Particle Background */
+.hero__particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: auto;
+}
+
+.hero__particles canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.hero__container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.hero__tagline {
+    position: absolute;
+    top: -400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    padding-left: 1.8em;
+    font-size: clamp(1rem, 1vw, 5rem);
+    font-weight: var(--font-weight-semibold);
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background-color:rgba(111, 151, 177, 0.308);
+    width: 22em;
+    max-width: 100%;
+    height: 5em;
+    border-radius: 8px;
+}
+
+
+.hero__title {
+    position: absolute;
+    top: -280px;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 6vw, 12rem);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-surface);
+}
+
+.hero__description {
+    position: absolute;
+    font-size: var(--font-size-lg);
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.hero__buttons {
+    position: absolute;
+    top:200px;
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.hero__btn {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-radius: var(--radius-md);
+    font-weight: var(--font-weight-semibold);
+    transition: all var(--transition-base);
+}
+
+.hero__btn--primary {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+}
+
+.hero__btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.hero__btn--secondary {
+    background-color: transparent;
+    color: var(--color-surface);
+    border: 2px solid var(--color-surface);
+}
+
+.hero__btn--secondary:hover {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+
+@media screen and (max-width: 1024px) {
+    .hero {
+        padding: var(--spacing-2xl);
+    }
+
+    .hero__tagline {
+        top: -300px;
+    }
+
+    .hero__title {
+        top: -200px;
+    }
+
+    .hero__buttons {
+        top: 150px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .hero {
+        padding: var(--spacing-xl);
+        align-items: flex-start;
+        padding-top: 100px;
+    }
+
+    .hero__container {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
+
+    .hero__tagline {
+        position: relative;
+        top: auto;
+        width: calc(100% - 2em);
+        max-width: 100%;
+        font-size: clamp(0.75rem, 2.5vw, 1rem);
+        padding-left: 1em;
+        padding-right: 1em;
+        box-sizing: border-box;
+    }
+
+    .hero__title {
+        position: relative;
+        top: auto;
+        font-size: clamp(1.5rem, 5vw, 3rem);
+    }
+
+    .hero__description {
+        position: relative;
+        top: auto;
+        font-size: var(--font-size-base);
+        max-width: 100%;
+    }
+
+    .hero__buttons {
+        position: relative;
+        top: auto;
+        flex-direction: column;
+        width: 100%;
+        gap: var(--spacing-sm);
+        margin-top: var(--spacing-3xl);
+    }
+
+    .hero__btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE SMALL
+   ======================================== */
+
+@media screen and (max-width: 480px) {
+    .hero {
+        padding: var(--spacing-lg);
+        padding-top: 80px;
+    }
+
+    .hero__tagline {
+        font-size: clamp(0.65rem, 3vw, 0.85rem);
+        height: auto;
+        padding: 0.8em;
+    }
+
+    .hero__title {
+        font-size: clamp(1.2rem, 6vw, 2rem);
+    }
+
+    .hero__buttons {
+        margin-top: var(--spacing-2xl);
+    }
+}
